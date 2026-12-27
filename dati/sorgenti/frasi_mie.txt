@@ -1,0 +1,144 @@
+sei!|Siamo in {sei} a tavola.
+sei!|Mi alzo alle {sei} ogni mattina.
+sei!|Quattro più due fa {sei}.
+il fatto|Il {fatto} è che non ho tempo.
+il ricordo|Ho un bel {ricordo} di quella vacanza.
+la legge|La {legge} è uguale per tutti.
+la legge|È contro la {legge} guidare senza patente.
+il corso|Faccio un {corso} di cucina il martedì.
+il corso|Il {corso} di italiano inizia a ottobre.
+il danno|La pioggia ha fatto molti {danni}.
+l'uso|Leggi bene: c'è scritto il modo d'{uso}.
+il dato|Mancano alcuni {dati} importanti.
+la funzione|Questo tasto non ha nessuna {funzione}.
+il parente|A Natale vengono tutti i {parenti}.
+il parente|Ho molti {parenti} in Italia.
+la puzza|Apri la finestra, c'è una {puzza} terribile!
+il canto|Mia sorella studia {canto}.
+l'abito|Per il matrimonio serve un {abito} elegante.
+la spinta|Mi ha dato una {spinta} e sono caduto.
+la botta|Ho preso una {botta} al ginocchio.
+la raccolta|A ottobre c'è la {raccolta} delle olive.
+la fiera|Domenica c'è la {fiera} in paese.
+la coperta|Ho freddo, mi passi la {coperta}?
+la coperta|D'inverno dormo con due {coperte}.
+verso|Ci vediamo {verso} le otto.
+verso|Sto andando {verso} casa.
+sveglio|Sono le tre di notte e sono ancora {sveglio}!
+sveglio|Sei {sveglia}? Ti posso chiamare?
+stretto|Questi pantaloni sono troppo {stretti}.
+saggio|Mio nonno è un uomo {saggio}.
+isolato|D'inverno il paese resta {isolato} per la neve.
+la moto|Mio cugino va al lavoro in {moto}.
+il ballo|Dopo la cena c'è il {ballo}.
+il rapporto|Ho un bel {rapporto} con mia sorella.
+allegro|Oggi sei molto {allegro}, che è successo?
+il soggiorno|Il divano è in {soggiorno}.
+l'avviso|Sulla porta c'è un {avviso}: chiuso per ferie.
+sodo|Per colazione mangio un uovo {sodo}.
+l'influenza|Marco è a letto con l'{influenza}.
+la cassa|C'è molta fila alla {cassa}.
+la spina|La rosa è bella, ma ha le {spine}.
+la farina|Per la pizza servono acqua, {farina} e lievito.
+la pentola|Metti l'acqua nella {pentola} per la pasta.
+la crema|Per me un cornetto alla {crema}.
+il campo|I ragazzi giocano a calcio nel {campo}.
+il mare|Domani andiamo tutti al {mare}!
+l'autobus|A quest'ora l'{autobus} è sempre pieno.
+la riserva|Oggi gioco io, tu sei la {riserva}.
+buffo|Con quel cappello sei proprio {buffo}!
+la mappa|Hai una {mappa} della città?
+il periodo|È un {periodo} difficile per tutti.
+l'insegnante|La nuova {insegnante} di italiano è bravissima.
+il percorso|Il {percorso} a piedi dura due ore.
+la gola|Ho mal di {gola}, prendo un tè caldo.
+il paradiso|Questa spiaggia è un {paradiso}!
+accadere|È {accaduto} tutto in un attimo.
+il tentativo|Al terzo {tentativo} ci sono riuscito.
+il cambio|Mi aiuti a fare il {cambio} della gomma?
+il diritto|Ho il {diritto} di sapere la verità.
+il muro|Hanno appeso le foto al {muro}.
+la spalla|Porta il bambino sulle {spalle}.
+il mago|Il {mago} ha tirato fuori un coniglio dal cappello.
+il muscolo|Dopo la palestra mi fanno male tutti i {muscoli}.
+la roccia|I bambini saltano dalla {roccia} nell'acqua.
+incazzarsi|Se arrivi tardi, mio padre si {incazza}!
+il gigante|Mio cugino è alto due metri, è un {gigante}.
+il fiato|Dopo le scale sono senza {fiato}.
+il prosciutto|Un panino con {prosciutto} e mozzarella, per favore.
+il campanello|Suona il {campanello}, siamo al terzo piano.
+il leone|Allo zoo c'è un {leone} che dorme sempre.
+grigio|Il cielo è {grigio}, forse piove.
+marrone|Ha gli occhi {marroni} come sua madre.
+viola|La Fiorentina gioca con la maglia {viola}.
+giallo|Il limone è {giallo}.
+azzurro|Gli {azzurri} hanno vinto la partita!
+arancione|La carota è {arancione}.
+blu|Il mare qui è {blu} scuro.
+rosso|Il semaforo è {rosso}, fermati!
+verde|Il semaforo è {verde}, vai!
+dicembre|A {dicembre} facciamo l'albero di Natale.
+gennaio|A {gennaio} fa molto freddo.
+maggio|A {maggio} iniziano le belle giornate.
+ottobre|A {ottobre} cadono le foglie.
+novembre|A {novembre} piove quasi ogni giorno.
+luglio|A {luglio} andiamo tutti al mare.
+agosto|Ad {agosto} in città è tutto chiuso.
+settembre|A {settembre} ricomincia la scuola.
+febbraio|A {febbraio} c'è il Carnevale.
+marzo|A {marzo} inizia la primavera.
+aprile|Ad {aprile} piove spesso.
+giugno|A {giugno} finisce la scuola.
+lunedì|Il {lunedì} nessuno vuole andare a lavorare.
+martedì|Il {martedì} vado in palestra.
+mercoledì|Il {mercoledì} c'è il mercato in piazza.
+giovedì|{Giovedì} gnocchi!
+venerdì|È {venerdì}, finalmente!
+sabato|{Sabato} sera usciamo con gli amici.
+domenica|La {domenica} pranziamo dalla nonna.
+popolare|È una canzone molto {popolare} in Italia.
+popolare|Il calcio è lo sport più {popolare}.
+familiare|La tua voce mi è {familiare}.
+familiare|Ieri c'è stato un pranzo {familiare}.
+nuvoloso|Oggi il cielo è {nuvoloso}.
+nuvoloso|Domani sarà {nuvoloso}, niente mare.
+nevicare|Guarda fuori, sta {nevicando}!
+nevicare|In montagna ha {nevicato} tutta la notte.
+alzarsi!|La mattina mi {alzo} alle sette.
+alzarsi!|Dai, {alzati}, è tardi!
+alzarsi!|La domenica ci {alziamo} tardi.
+asciugare|Io lavo i piatti e tu li {asciughi}.
+asciugare|I vestiti si {asciugano} al sole.
+goloso|Mio zio è {goloso}: mangia sempre due dolci.
+goloso|Sei proprio {golosa}, hai finito il gelato!
+la zanzara|Una {zanzara} mi ha punto tutta la notte.
+la zanzara|Chiudi la finestra, entrano le {zanzare}!
+raffreddare|Mangia la pasta, si {raffredda}!
+raffreddare|Aspetta, fai {raffreddare} il caffè.
+apparecchiare|{Apparecchia} la tavola, è quasi pronto!
+apparecchiare|Chi ha {apparecchiato} oggi?
+l'uva|L'{uva} è matura, facciamo il vino.
+l'uva|Vuoi un po' d'{uva}? È dolcissima.
+la forchetta|Mi è caduta la {forchetta}, me ne dai un'altra?
+la suocera|Mia {suocera} viene a pranzo ogni domenica.
+il cucchiaio|Un {cucchiaio} di zucchero nel tè, grazie.
+la cipolla|Quando taglio la {cipolla}, piango sempre.
+il pomodoro|Oggi facciamo gli spaghetti al {pomodoro}.
+il cameriere|{Cameriere}, il conto per favore!
+il cognato|Mio {cognato} lavora in banca.
+il trono|Il re è seduto sul {trono}.
+la mossa|Tocca a te, fai la tua {mossa}!
+il sacrificio|I miei nonni hanno fatto molti {sacrifici} per noi.
+la nonna|La {nonna} fa le lasagne più buone del mondo.
+il nonno|Mio {nonno} racconta sempre la stessa storia.
+il cugino|D'estate gioco sempre con i miei {cugini}.
+la zia|Mia {zia} abita a Napoli.
+giù|Vieni {giù}, è pronto!
+il casino|In cucina c'è un {casino}, chi pulisce?
+beh|{Beh}, non è facile da spiegare.
+la figata|Il concerto era una {figata}!
+stufo|Sono {stufo} di aspettare l'autobus.
+magari|Vieni in vacanza con noi? {Magari}!
+mica|Non sono {mica} stanco!
+la serata|È stata una bella {serata}, grazie di tutto.
+la roba|Togli la tua {roba} dal tavolo.

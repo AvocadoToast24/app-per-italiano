@@ -1,0 +1,104 @@
+@font-face{font-family:Titillium;src:url(../font/titillium-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Titillium;src:url(../font/titillium-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Titillium;src:url(../font/titillium-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;
+  --bg:light-dark(#fff,#0a1a33);--ink:light-dark(#10233f,#eef3fa);--soft:light-dark(#4a5d78,#a9b9d1);
+  --panel:light-dark(#eaf3fb,#132a4d);--line:light-dark(#c4d8ea,#28456f);
+  --cielo:light-dark(#8cc9f0,#0d2247);--cielo2:light-dark(#d9effb,#1d3c70);
+  --blu:light-dark(#1c6fb8,#6db5ee);--rosso:light-dark(#c23a26,#e4664f);--su-rosso:light-dark(#fff,#1d0a06);
+  --ocra:light-dark(#efb040,#a26e1c);--rosa:light-dark(#e58f78,#8a4a40);--persiana:light-dark(#2c6e63,#1b463f);
+  --lume:light-dark(#36597c,#ffd989);--filo:light-dark(#4c5f74,#6d84a4);--sole:light-dark(#ffe08a,#e8edf6)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Titillium,"Trebuchet MS",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+main{max-width:620px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 20px calc(96px + env(safe-area-inset-bottom))}
+main.piena{padding-bottom:calc(20px + env(safe-area-inset-bottom));min-height:100dvh;display:flex;flex-direction:column}
+h1{font-size:34px;line-height:1.08;font-weight:700;margin:0 0 8px;text-wrap:balance}
+h2{font-size:21px;line-height:1.2;font-weight:700;margin:32px 0 10px}
+p{margin:0 0 12px}.piano{color:var(--soft)}
+.attesa{padding-top:40vh;text-align:center}
+button,.btn{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--blu);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:10px 22px;border:0;border-radius:12px;background:var(--panel);font-weight:600;text-align:center;text-decoration:none}
+.btn.forte{background:var(--rosso);color:var(--su-rosso);font-size:19px;font-weight:700}
+.btn.larga{width:100%}
+.btn.male{background:none;border:2px solid var(--rosso);color:var(--rosso)}
+.btn:active{transform:translateY(1px)}
+.fila{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px}
+.giu{margin-top:auto;padding-top:20px;display:grid;gap:10px}
+svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+
+/* today */
+.scena{display:block;width:100vw;margin:calc(-1*max(20px,env(safe-area-inset-top))) calc(50% - 50vw) 22px;height:clamp(240px,40vh,340px);stroke:none;background:var(--cielo)}
+mark{background:none;color:var(--rosso);font-weight:600}
+.scena text{fill:var(--ink);font:700 21px Titillium,sans-serif;text-anchor:middle}
+.scena .oggi{fill:var(--rosso)}
+.vento{transform-box:fill-box;transform-origin:50% 0;animation:vento 4s ease-in-out infinite alternate}
+@keyframes vento{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@media(prefers-reduced-motion:reduce){.vento{animation:none}}
+.conti{display:flex;gap:28px;margin:14px 0 20px}
+.conti b{display:block;font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
+.livelli{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:10px 0 8px}
+.livelli i{height:14px;border-radius:4px;background:var(--panel);overflow:hidden}
+.livelli i::before{content:"";display:block;height:100%;width:var(--p);background:var(--blu)}
+.livelli i.qui{outline:2px solid var(--rosso);outline-offset:1px}
+
+/* cards */
+.testa{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:12px;margin-bottom:16px}
+.testa button{width:48px;height:48px;border:0;background:none;padding:12px}
+.testa span{font-variant-numeric:tabular-nums;color:var(--soft)}
+.avanza{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}
+.avanza i{display:block;height:100%;width:var(--p);background:var(--blu);transition:width .25s}
+.carta{display:grid;justify-items:center;text-align:center;gap:14px;padding:8px 0}
+.emoji{font-size:clamp(64px,13vh,104px);line-height:1.15}
+.parola{font-size:38px;line-height:1.1;font-weight:700;margin:0;overflow-wrap:anywhere}
+.def{font-size:20px;line-height:1.35;color:var(--soft);max-width:26em;margin:0;text-wrap:balance}
+.frase{font-size:26px;line-height:1.35;font-weight:600;margin:4px 0;text-wrap:balance}
+.frase mark{background:none;color:var(--rosso)}
+.buco{display:inline-block;min-width:3.2em;border-bottom:3px solid var(--rosso);height:1em;vertical-align:baseline}
+.compito{font-weight:600;color:var(--blu);margin:0}
+.ascolta{width:60px;height:60px;border-radius:50%;border:0;background:var(--blu);color:var(--bg);padding:16px}
+.forme{color:var(--soft);margin:0}.forme b{font-weight:600;color:var(--ink)}
+.voti{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.voti button{min-height:68px;border:0;border-radius:12px;background:var(--panel);font-weight:700;padding:8px 2px;line-height:1.2}
+.voti small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.voti [data-v="1"]{box-shadow:inset 0 -5px 0 var(--rosso)}.voti [data-v="2"]{box-shadow:inset 0 -5px 0 var(--ocra)}
+.voti [data-v="3"]{box-shadow:inset 0 -5px 0 var(--blu)}.voti [data-v="4"]{box-shadow:inset 0 -5px 0 var(--persiana)}
+
+/* test */
+.prova{gap:6px;padding:0}.prova .testo{display:flex;align-items:center;justify-content:center;gap:12px}.prova .parola{font-size:32px}.prova .def{font-size:18px}.prova .ascolta{width:46px;height:46px;padding:11px;flex:none}
+.scelte{display:grid;gap:10px;margin-top:8px}
+.scelte button{display:grid;grid-template-columns:44px 1fr;align-items:center;gap:12px;min-height:60px;padding:6px 14px;border:2px solid var(--line);border-radius:12px;background:none;text-align:start;line-height:1.3}
+.scelte button>span:first-child{font-size:30px;text-align:center}
+.scelte .si{border-color:var(--blu);background:var(--panel)}.scelte .no{border-color:var(--rosso)}
+.scelte button:disabled{color:inherit;opacity:1;cursor:default}
+
+/* words */
+input[type=search],select,textarea{font:inherit;width:100%;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+textarea{min-height:96px;font-size:16px}
+.filtri{display:flex;gap:8px;overflow-x:auto;margin:12px -20px;padding:2px 20px}
+.filtri button{flex:none;min-height:44px;padding:4px 16px;border:2px solid var(--line);border-radius:22px;background:none}
+.filtri [aria-pressed=true]{background:var(--blu);border-color:var(--blu);color:var(--bg);font-weight:600}
+.elenco{list-style:none;margin:0;padding:0}
+.elenco li{border-bottom:1px solid var(--line)}
+.elenco summary,.elenco .riga{display:grid;grid-template-columns:40px 1fr auto;gap:10px;align-items:center;min-height:56px;cursor:pointer;list-style:none}
+.elenco summary::-webkit-details-marker{display:none}
+.elenco .e{font-size:25px;text-align:center;white-space:nowrap;overflow:hidden}
+.elenco b{font-weight:600;font-size:19px}.elenco small{color:var(--soft);font-size:14px}
+.dentro{padding:0 0 16px 50px}.dentro .btn{min-height:46px;padding:6px 16px;margin:4px 6px 0 0}
+.dentro mark{background:none;color:var(--rosso);font-weight:600}
+
+/* options */
+label{display:block;font-weight:600;margin:20px 0 6px}
+input[type=range]{width:100%;accent-color:var(--blu);height:36px}
+.gruppo{display:grid;gap:10px;margin:10px 0}
+.nota{background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0}
+
+#barra{position:fixed;inset:auto 0 0;display:grid;grid-template-columns:repeat(3,1fr);max-width:620px;margin:0 auto;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+#barra[hidden]{display:none}
+#barra a{display:grid;justify-items:center;gap:2px;padding:9px 0 8px;color:var(--soft);text-decoration:none;font-size:14px;font-weight:600}
+#barra svg{width:25px;height:25px}#barra [aria-current]{color:var(--rosso)}
+#avviso{position:fixed;inset:auto 16px calc(90px + env(safe-area-inset-bottom));margin:auto;max-width:520px;background:var(--ink);color:var(--bg);border-radius:12px;padding:14px 18px;opacity:0;pointer-events:none;transition:opacity .2s;text-align:center}
+#avviso.su{opacity:1}
+@media(max-height:640px){.emoji{font-size:54px}.frase{font-size:22px}.carta{gap:9px}.parola{font-size:32px}}
+@media(max-width:350px){.voti button{font-size:15px}}

@@ -1,0 +1,792 @@
+il|👉|parola piccola prima di un nome: ... pane, ... casa
+essere|🧍|dire chi sei o come sei: io ... Marco, tu ... stanco
+e|➕|unisce due cose: pane ... acqua
+avere|🤲|una cosa è mia, è con me|*
+di|🔗|dice di chi è: la casa ... Anna
+uno|1️⃣|il numero prima di due
+non|🚫|fa diventare la frase un no
+che|🔗|unisce due frasi: so ... vieni
+a|📍|dice dove o a chi: vado ... Roma
+fare|🛠️|lavorare a una cosa, creare: ... una torta|*
+per|🎁|dice il perché o a chi va una cosa: è ... te|*
+del|🔗|di + il
+in|📦|dentro un posto: sono ... casa
+mi|🙋|a me, me: ... piace, ... chiamo
+cosa|❓|un oggetto, o la domanda: che ...?
+ci|📍|qui, lì, in quel posto: ... vado domani|*
+si|🪞|lui o lei fa a sé: ... lava, ... chiama
+al|📍|a + il
+stare|🧘|essere in un posto o in un modo: come stai?
+ma|↔️|mette due idee contro: è bello ... caro|*
+potere|💪|avere la possibilità: ... uscire?
+andare|🚶|muoversi verso un posto|*
+dire|🗣️|usare le parole, parlare a qualcuno
+volere|🌟|avere voglia di una cosa: ... un caffè|*
+con|👫|insieme a: vengo ... te
+mio|🙋|è di me: il ... cane
+dovere|📌|fare una cosa perché è necessaria: ... studiare
+no|👎|il contrario di sì
+ti|👉|a te, te: ... amo, ... chiamo
+sapere|🧠|avere una cosa nella testa: ... la risposta
+tutto|💯|ogni parte, il 100%
+questo|👇|una cosa vicina a me
+quello|👉|una cosa lontana da me|*
+da|🛫|dice il punto di inizio: vengo ... Roma|*
+come|🟰|uguale a; o la domanda: ... stai?
+se|🔀|forse sì, forse no: ... piove, resto a casa
+io|🙋|la persona che parla
+bene|👍|in modo buono: sto ...
+nel|📦|in + il
+qui|📍|in questo posto, vicino a me
+suo|👤|è di lui o di lei
+tuo|👉|è di te
+vedere|👀|usare gli occhi
+solo|1️⃣|senza altre persone, senza altro
+tu|👉|la persona che ascolta me
+me|🙋|io, dopo una parola piccola: vieni con ...
+pensare|💭|usare la testa
+te|👉|tu, dopo una parola piccola: vengo con ...
+dal|🛫|da + il
+ora|⏰|in questo momento; o 60 minuti
+altro|➕|non questo, uno diverso
+quando|📅|in che momento?
+ne|🍰|di questo, di quello: ... voglio due|*
+sì|👍|il contrario di no
+lei|👩|una donna; o il modo gentile di dire tu
+venire|🏃|muoversi verso chi parla: vieni qui!
+sul|🔝|su + il
+anche|➕|in più, pure: vengo ... io|*
+il signore|🤵|un uomo, detto in modo gentile
+prendere|🤏|mettere una cosa nella mano: ... il telefono
+molto|📈|tanto, in grande quantità
+parlare|🗣️|dire parole a qualcuno|*
+credere|🙏|pensare che una cosa è vera
+sentire|👂|usare le orecchie; o provare caldo, freddo, amore
+mai|🚫|in nessun momento: non è ... in ritardo|*
+o|🔀|questo oppure quello: tè ... caffè?
+dove|🗺️|in che posto?|*
+grazie|🙏|lo dici quando ricevi un regalo
+chi|👤|quale persona?|*
+perché|🤔|la domanda sul motivo, e anche la risposta
+più|➕|in numero maggiore: ne voglio di ...
+beh|🤷|lo dici prima di rispondere, mentre pensi|*
+trovare|🔎|vedere dove è una cosa persa|*
+lui|👨|un uomo, un ragazzo
+dare|🤲|mettere una cosa nelle mani di un altro
+vero|✅|non falso: è ...?
+niente|🈳|nessuna cosa, zero|*
+qualcosa|📦|una cosa, ma non so quale|*
+così|👌|in questo modo
+davvero|😮|sul serio, veramente|*
+ancora|🔁|un'altra volta; o fino a questo momento|*
+la casa|🏠|il posto dove abiti
+nostro|👨‍👩‍👧|è di noi
+lasciare|👋|non prendere con sé, andare via da qualcosa|*
+bello|😍|molto piacevole da guardare
+chiamare|📞|dire il nome di qualcuno, o telefonare
+noi|👥|io e altre persone
+la volta|🔢|un momento che si può contare: una ..., due ...|*
+su|⬆️|in alto, sopra: il gatto è ... letto
+due|2️⃣|uno più uno
+l'amico|🤝|una persona cara, non della famiglia
+capire|💡|sapere che cosa vuol dire|*
+quindi|➡️|per questo motivo: piove, ... resto a casa|*
+l'anno|📆|dodici mesi
+aspettare|⏳|restare fermo fino a quando arriva qualcuno|*
+piacere|😊|essere buono per me: la pizza mi piace|*
+nessuno|🚷|zero persone|*
+quanto|🔢|che numero, che prezzo?
+l'uomo|👨|un maschio adulto
+certo|👍|sì, sono sicuro
+prima|⏮️|in un momento che viene avanti a un altro: ... mangio, poi esco
+sempre|♾️|in ogni momento
+guardare|👀|usare gli occhi con attenzione: ... la TV|*
+il tempo|⏳|passa con le ore; o sole e pioggia
+proprio|🎯|esattamente: è ... lui!
+sembrare|🤔|avere l'aria di, dare l'idea di: sembri stanco|*
+loro|👥|quelle persone, non noi|*
+il ragazzo|👦|un uomo molto giovane|*
+forse|🤷|non sono sicuro: può essere sì o no|*
+mettere|📥|dare un posto a una cosa: ... il libro sul tavolo
+tornare|🔙|venire di nuovo a casa, o in un posto|*
+morire|🪦|finire di vivere
+il giorno|🌞|ventiquattro ore|*
+la vita|🌱|il tempo tra la nascita e la fine
+cercare|🔎|guardare dappertutto per vedere dove è una cosa|*
+qualcuno|👤|una persona, ma non so chi|*
+poi|⏭️|dopo: prima mangio, ... dormo|*
+la parte|🍰|un pezzo del tutto
+fuori|🚪|non dentro|*
+vi|👥|a voi, voi: ... chiamo domani|*
+nuovo|✨|non vecchio, appena comprato
+chiedere|🙋|fare una domanda a qualcuno|*
+la persona|🧑|un uomo o una donna
+portare|🎒|avere con sé e muovere in un altro posto|*
+succedere|💥|quando c'è un fatto: che cosa è successo?|*
+arrivare|🛬|essere alla fine del viaggio|*
+buono|😋|che ha un sapore piacevole; o una persona gentile
+stesso|🟰|uguale, non un altro
+conoscere|🤝|sapere chi è una persona
+il lavoro|💼|quello che fai per avere soldi|*
+adesso|⏰|in questo momento, ora|*
+il posto|📍|dove è una cosa o una persona|*
+il padre|👨‍👧|il papà
+voi|👥|tu e altre persone
+il bisogno|🆘|quando ti serve una cosa: ho ... di aiuto|*
+tanto|📈|molto, in grande quantità
+riuscire|🏆|arrivare a fare una cosa difficile|*
+dopo|⏭️|più tardi, non prima|*
+ciao|👋|lo dici agli amici quando arrivi o vai via|*
+via|🛣️|lontano da qui; o una strada
+finire|🏁|arrivare all'ultima parte
+grande|🐘|non piccolo
+il modo|🛠️|come si fa una cosa
+il figlio|👦|il bambino di un padre e di una madre
+meglio|📈|più bene
+vostro|👥|è di voi
+senza|🚫|non con: caffè ... zucchero|*
+sicuro|✅|che non ha dubbi; o senza pericolo
+ogni|🔁|tutti, uno per uno: ... giorno|*
+primo|🥇|il numero uno della fila
+il problema|⚠️|una cosa difficile da risolvere
+qualche|🔢|alcuni, non molti: ... giorno fa|*
+il bambino|👶|una persona molto piccola di età|*
+troppo|🥵|più del giusto: fa ... caldo|*
+giusto|✔️|non sbagliato
+ecco|👉|lo dici quando dai o mostri una cosa: ... il pane!|*
+aiutare|🤝|fare una cosa per chi ha un problema
+la donna|👩|una femmina adulta|*
+male|🤕|non bene; o quando senti dolore
+uscire|🚪|andare fuori|*
+tra|↔️|in mezzo a due cose|*
+già|⏱️|prima di adesso: ho ... mangiato|*
+la mamma|👩‍👧|la madre, detto con amore
+servire|🧰|essere utile, essere necessario: a cosa serve?
+tenere|✊|avere in mano e non lasciare
+la madre|👩‍👦|la mamma
+il momento|⏱️|un tempo molto corto
+il favore|🙏|una cosa gentile fatta per un altro: per ...
+entrare|🚪|andare dentro
+pronto|✅|che può iniziare subito; o al telefono: ...?
+la mano|✋|ha cinque dita
+il tipo|🏷️|un genere di cosa; o un uomo che non conosci
+perdere|😞|non avere più una cosa, non vincere
+quale|❓|che cosa tra queste?
+l'idea|💡|un pensiero nuovo
+ricordare|🧠|avere ancora nella testa una cosa del passato|*
+piccolo|🐭|non grande|*
+pregare|🙏|parlare con Dio; o chiedere con forza
+i soldi|💶|servono per comprare|*
+provare|🧪|fare una cosa per vedere se va bene|*
+vivere|🌱|essere al mondo; o abitare
+il caso|🎲|una situazione; o quando non lo decide nessuno
+la forza|💪|serve per alzare cose pesanti
+appena|⏱️|pochissimo tempo fa: sono ... arrivato|*
+il nome|📛|la parola per chiamare una persona
+ultimo|🔚|che viene alla fine della fila
+tre|3️⃣|due più uno
+la ragazza|👧|una donna molto giovane|*
+oggi|📅|il giorno tra ieri e domani|*
+la scusa|🙇|quello che dici quando hai sbagliato
+secondo|🥈|il numero due della fila
+l'accordo|🤝|quando due persone vogliono la stessa cosa: d'...
+lavorare|💼|fare qualcosa per avere soldi|*
+ascoltare|🎧|sentire con attenzione|*
+la gente|👥|molte persone insieme
+dentro|📥|non fuori
+la famiglia|👨‍👩‍👧‍👦|genitori, figli, nonni, zii
+il mondo|🌍|la terra con tutti i paesi
+bastare|✋|essere abbastanza: basta così!|*
+leggere|📖|guardare le parole di un libro
+amare|❤️|voler bene moltissimo
+nulla|🈳|niente, zero|*
+la ragione|🧠|il motivo; hai ... = dici una cosa giusta
+scusare|🙇|non essere arrabbiato per un errore: mi scusi!
+la notte|🌙|quando è buio e si dorme
+la testa|🧑|sta sopra il collo, ha occhi e bocca|*
+la storia|📖|fatti veri o inventati che si raccontano
+insieme|👫|uno con l'altro, non da soli|*
+usare|🔧|prendere una cosa per fare un lavoro: ... il coltello
+subito|⚡|adesso, senza aspettare|*
+diventare|🐛🦋|passare a essere un'altra cosa: ... grande|*
+unico|☝️|ce n'è solo uno
+il tesoro|💎|oro e cose preziose; o parola dolce per chi ami
+sotto|⬇️|più in basso di: il gatto è ... il letto|*
+migliore|🏅|più buono di tutti
+la settimana|🗓️|sette giorni
+il minuto|⏱️|sessanta secondi
+la moglie|👰|la donna sposata con un uomo|*
+il dottore|👨‍⚕️|cura chi sta male
+la porta|🚪|la apri per entrare in casa
+vecchio|👴|non giovane, non nuovo
+il fratello|👦👦|un maschio con i tuoi stessi genitori|*
+preoccupare|😟|far pensare a un problema con ansia
+fino|➡️|dice il punto dove finisce: ... a domani|*
+fermare|🛑|non far andare avanti|*
+mangiare|🍝|mettere il cibo in bocca|*
+l'occhio|👁️|serve per vedere
+bravo|👏|che fa bene le cose|*
+rimanere|🪑|non andare via, restare|*
+poco|🤏|non molto
+meno|➖|in quantità più piccola
+smettere|🛑|non fare più una cosa: smetti!|*
+il piano|🎹|un programma; un livello di una casa; uno strumento
+l'amore|❤️|quello che senti per chi ami
+l'aiuto|🆘|lo chiedi quando sei in pericolo
+avanti|⏩|verso quello che hai di fronte; o: entra!
+la macchina|🚗|ha quattro ruote, si guida|*
+il successo|🏆|quando una cosa va molto bene
+la polizia|👮|arriva se c'è un ladro
+lì|👉|in quel posto
+il capo|👔|chi comanda al lavoro|*
+alcuno|🔢|qualche: alcuni amici, alcune volte
+il punto|🔴|un segno piccolo e rotondo; o dove sei in un gioco
+sperare|🤞|volere che una cosa bella succeda
+la fine|🔚|l'ultima parte
+la paura|😱|la senti davanti a un pericolo|*
+domani|➡️|il giorno dopo oggi|*
+felice|😄|molto contento
+mentre|⏳|nello stesso tempo: mangio ... guardo la TV
+cambiare|🔄|far diventare diverso
+la parola|🔤|è fatta di lettere: "cane" è una ...
+abbastanza|👌|né poco né troppo|*
+serio|😐|che non ride e non scherza
+iniziare|▶️|fare la prima parte
+la domanda|❓|la fai quando vuoi sapere|*
+comunque|🤷|in ogni caso: piove, ... esco|*
+il giro|🚲|una passeggiata; un movimento in tondo
+restare|🪑|non andare via|*
+il mese|📅|trenta giorni: gennaio, febbraio...
+nemmeno|🚫|neanche: non ho ... un euro|*
+la sera|🌆|tra il pomeriggio e la notte|*
+mandare|📤|far arrivare una cosa a qualcuno: ... un messaggio
+presto|⏰|dopo poco tempo; o non tardi|*
+continuare|▶️|andare avanti, non fermarsi
+neanche|🚫|nemmeno: ... io vengo|*
+strano|👽|non normale
+la strada|🛣️|ci passano le macchine|*
+qua|📍|qui, vicino a me
+fantastico|🤩|molto molto bello
+vicino|📍|non lontano; o chi abita accanto a te
+quasi|🤏|non del tutto, manca poco
+sedere|🪑|stare su una sedia; o la parte del corpo per farlo
+scrivere|✍️|mettere parole su un foglio
+la prova|🧪|un test; o quello che mostra la verità
+bere|🥤|mettere acqua in bocca e mandarla giù
+importante|❗|che conta molto
+contro|⚔️|non con, ma dall'altra parte
+prossimo|⏭️|quello che viene dopo: la ... settimana
+la colpa|👈|quando l'errore è tuo: è ... mia!
+scoprire|🔍|trovare una cosa che nessuno sapeva
+sbagliare|❌|fare un errore|*
+chiudere|🔒|il contrario di aprire|*
+invece|🔄|al contrario: io dormo, lui ... lavora|*
+la terra|🌍|il nostro pianeta; o dove crescono le piante
+significare|💬|voler dire: che cosa significa?
+almeno|☝️|non meno di: dormi ... otto ore
+il numero|🔢|uno, due, tre...
+la scuola|🏫|ci vanno i bambini per imparare
+possibile|🤞|che può succedere
+pagare|💳|dare i soldi per una cosa
+sposare|💍|diventare marito o moglie di qualcuno
+magari|🤞|forse; o: come mi piacerebbe!|*
+importare|🤷|contare molto per me: non mi importa
+difficile|🧗|non facile
+il cuore|❤️|batte dentro il petto
+dormire|😴|chiudere gli occhi di notte e riposare
+mezzo|🌗|la metà: ... litro
+il papà|👨‍👧|il padre, detto con amore
+forte|💪|che ha molti muscoli; non debole
+caro|💸|che costa molto; o una persona a cui vuoi bene
+la morte|🪦|la fine della vita
+aprire|🔓|il contrario di chiudere
+il corpo|🧍|testa, braccia, gambe e tutto il resto
+funzionare|⚙️|andare bene, detto di una macchina o di un piano
+diverso|🔀|non uguale
+il sangue|🩸|rosso, esce se ti tagli
+intendere|💬|voler dire, avere in mente
+la stanza|🛏️|una parte della casa con porta e muri|*
+la figlia|👧|la bambina di un padre e di una madre
+tardi|🌃|non presto: è ..., vado a letto
+l'acqua|💧|la bevi quando hai sete
+il marito|🤵|l'uomo sposato con una donna
+trattare|🤝|comportarsi con qualcuno: mi tratta bene
+controllare|🔍|guardare se tutto va bene
+ieri|⬅️|il giorno prima di oggi
+pure|➕|anche: vieni ... tu!|*
+indietro|⏪|non avanti|*
+muovere|🏃|non lasciare fermo
+seguire|👣|andare dietro a qualcuno
+l'auto|🚗|la macchina
+ciò|👉|questa cosa, quella cosa|*
+perfetto|💯|senza nessun errore
+la festa|🎉|musica, amici, torta
+la sorella|👧👧|una femmina con i tuoi stessi genitori|*
+veramente|😮|davvero, sul serio
+rendere|🎁|dare di nuovo, o far diventare: mi rende felice
+il piede|🦶|lo metti nella scarpa
+il telefono|📱|serve per chiamare
+rispondere|💬|parlare dopo una domanda
+stasera|🌆|la fine di oggi, prima della notte|*
+l'affare|🤝|un lavoro con soldi, o un buon prezzo
+il senso|💭|quello che una cosa vuol dire
+salvare|🛟|portare via da un pericolo
+il conto|🧾|al ristorante dice quanto paghi
+entrambi|👥|tutti e due|*
+lungo|📏|non corto
+ottimo|🌟|molto buono|*
+immaginare|💭|vedere una cosa nella mente
+dietro|🔙|non davanti|*
+la roba|📦|cose, oggetti: quanta ...!|*
+la foto|📸|la fai con il telefono: sorridi!
+parere|🤔|sembrare; o quello che pensi: qual è il tuo ...?
+il sacco|🛍️|una grande borsa; un ... di = molti
+ricevere|🎁|avere una cosa da qualcuno
+cinque|5️⃣|le dita di una mano
+l'ufficio|🏢|ci lavori con il computer
+giocare|⚽|divertirsi con una palla o con le carte
+il gioco|🎲|carte, palla, puzzle: ti diverti
+verso|➡️|nella direzione di: vado ... casa
+alto|🦒|non basso
+cominciare|▶️|fare la prima parte, iniziare|*
+capitare|💥|succedere per caso: può ... a tutti|*
+il genere|🏷️|un tipo di cosa o di film
+la guerra|⚔️|il contrario della pace
+quattro|4️⃣|due più due
+decidere|⚖️|scegliere che cosa fare
+il motivo|🤔|il perché di una cosa
+probabilmente|🤔|quasi certo, ma non al 100%
+l'attimo|⏱️|un momento cortissimo|*
+il film|🎬|lo guardi al cinema
+la signorina|👩|una donna giovane non sposata, detto con gentilezza
+mancare|🕳️|non esserci; mi manchi = vorrei averti qui|*
+incontrare|🤝|vedere una persona per strada o a un appuntamento
+la squadra|⚽|un gruppo che gioca insieme|*
+brutto|👹|non bello|*
+il libro|📚|ha molte pagine da leggere
+dimenticare|🫥|non ricordare più|*
+pazzo|🤪|che non ragiona bene, matto|*
+pieno|🥛|non vuoto|*
+vincere|🏆|arrivare primo in una gara
+esatto|🎯|sì, è proprio così
+il paio|🧦|due cose uguali: un ... di scarpe|*
+divertente|😂|che fa ridere
+libero|🕊️|che può fare quello che vuole
+il resto|💶|i soldi che ti danno dopo che hai pagato
+il cavolo|🥬|una verdura; o: ...! quando sei sorpreso|*
+il pezzo|🧩|una parte di una cosa|*
+comprare|🛒|dare soldi per avere una cosa
+il segreto|🤫|una cosa che non devi dire a nessuno
+esattamente|🎯|proprio così
+correre|🏃|andare a piedi molto veloce
+la faccia|😀|occhi, naso e bocca|*
+sopra|🔝|più in alto di
+lontano|🔭|non vicino
+la notizia|📰|un fatto nuovo che leggi sul giornale
+il cane|🐶|un animale amico dell'uomo, fa bau
+l'inizio|▶️|la prima parte
+facile|👌|non difficile
+scappare|🏃|correre via da un pericolo
+il passo|👣|lo fai con un piede quando cammini
+la voce|🗣️|la usi per parlare e cantare
+l'ordine|📋|quando tutto è al suo posto; o un comando
+il messaggio|💬|lo scrivi su WhatsApp
+la fortuna|🍀|quando ti succede una cosa bella per caso
+promettere|🤞|dire: lo farò di sicuro
+il matrimonio|💒|la festa quando due persone si sposano
+la luce|💡|il contrario del buio
+giovane|🧑|non vecchio
+il genitore|👨‍👩‍👧|il padre o la madre|*
+il fuoco|🔥|brucia ed è molto caldo
+là|👉|in quel posto lontano
+scegliere|☝️|prendere una cosa tra tante: questo o quello?|*
+attento|👀|che guarda e ascolta bene
+umano|🧍|di uomini e donne, non di animali
+nascondere|🙈|mettere dove nessuno può vedere|*
+preferire|💛|volere una cosa più di un'altra
+carino|🐱|abbastanza bello; o gentile|*
+la cena|🍽️|si mangia di sera
+partire|🧳|iniziare un viaggio|*
+l'avvocato|⚖️|ti aiuta con la legge
+la situazione|🌐|come stanno le cose in un momento
+toccare|👆|mettere la mano su una cosa
+la cura|💊|quello che fai per stare di nuovo bene
+bianco|⚪|il colore del latte
+la sicurezza|🦺|quando non c'è pericolo
+l'ospedale|🏥|ci vai se stai molto male
+permettere|👍|dire sì, lasciar fare
+preparare|👩‍🍳|fare tutto prima: ... la cena
+davanti|⏩|di fronte, non dietro|*
+l'attenzione|⚠️|la fai quando c'è un pericolo
+il paese|🏘️|una piccola città; o uno Stato come l'Italia
+occupare|🚽|prendere un posto: il bagno è occupato
+la causa|💥|quello che fa succedere un fatto
+buongiorno|🌞|lo dici di mattina quando incontri qualcuno
+rubare|🦹|prendere le cose degli altri|*
+però|↔️|ma: è bello, ... costa troppo
+cattivo|😈|non buono|*
+il re|👑|un uomo con la corona
+il nonno|👴|il padre di tuo padre o di tua madre|*
+il milione|💰|mille volte mille
+il presidente|🏛️|il capo di uno Stato
+la città|🏙️|Roma, Milano, Napoli
+nero|⚫|il colore della notte
+il medico|👩‍⚕️|il dottore
+il cliente|🛍️|chi compra in un negozio
+il campo|🌾|un grande spazio verde; ci giochi a calcio
+speciale|🌟|non come gli altri, unico
+scherzare|😜|dire una cosa per ridere, non sul serio|*
+grosso|🐘|molto grande|*
+durante|⏳|mentre c'è un'altra cosa: ... il film
+la chiave|🔑|apre la porta
+la mente|🧠|il posto dei pensieri
+fidarsi|🤝|sapere che una persona è sincera con te|*
+zitto|🤐|che non parla|*
+il bagno|🚿|la stanza con la doccia
+duro|🪨|non morbido, come una pietra
+chiaro|☀️|facile da capire; o non scuro
+tirare|🪢|il contrario di spingere; o lanciare
+l'informazione|ℹ️|la chiedi in stazione o su Internet
+oddio|😱|lo dici quando sei sorpreso o hai paura|*
+il gruppo|👥|molte persone insieme
+chiunque|👤|qualsiasi persona, non importa chi|*
+il cielo|🌤️|è blu, con sole e nuvole
+mentire|🤥|non dire la verità
+la musica|🎵|la ascolti con le cuffie
+imparare|🧠|sapere una cosa nuova dopo lo studio|*
+il colpo|👊|lo dai con la mano; o un rumore forte
+assolutamente|💯|al cento per cento
+la pace|🕊️|il contrario della guerra
+tranquillo|😌|senza ansia e senza rumore
+l'intenzione|🎯|quello che pensi di fare
+la prigione|⛓️|ci vanno i ladri
+fermo|🧍|che non si muove|*
+il fondo|🕳️|la parte più bassa
+semplice|👌|facile, non complicato
+piuttosto|⚖️|abbastanza; o: è meglio così|*
+togliere|➖|il contrario di mettere: ... le scarpe|*
+il servizio|🛎️|un lavoro fatto per gli altri
+dieci|🔟|nove più uno
+la carta|📄|ci scrivi sopra; o per giocare a briscola
+interessare|🧐|far venire voglia di sapere di più
+saltare|🤸|andare in alto con le gambe
+l'aria|🌬️|la respiri
+colpire|🎯|dare un pugno, o centrare con una palla
+maggiore|👆|più grande; il fratello ... è nato prima
+la giornata|🌞|il tempo dalla mattina alla sera|*
+l'incidente|🚑|quando due macchine si toccano forte
+la camera|🛏️|la stanza dove dormi|*
+il viaggio|✈️|quando vai lontano, con la valigia
+veloce|🐇|non lento
+l'errore|❌|una cosa sbagliata
+solito|🔁|di sempre, normale: il ... bar|*
+la nave|🚢|una barca molto grande
+il grado|🌡️|misura il caldo: trenta gradi
+la risposta|💬|viene dopo la domanda
+il rapporto|🤝|il legame tra due persone|*
+cadere|🍂|andare giù per terra
+vivo|🌱|non morto
+accettare|👍|dire sì a una cosa
+sognare|💭|vedere storie mentre dormi
+scorso|⬅️|passato da poco: la settimana scorsa|*
+fra|↔️|tra; ... due giorni = dopo due giorni|*
+intero|🥧|tutto, senza parti tolte
+qualunque|🤷|non importa quale: ... cosa|*
+insomma|🤷|in poche parole; o: così così|*
+rosso|🔴|il colore del pomodoro
+la verità|✅|il contrario della bugia
+la scelta|🔀|la fai tra due cose|*
+i capelli|💇|li hai sulla testa, li tagli
+l'appuntamento|📅|un'ora e un posto per vedersi|*
+giù|⬇️|in basso|*
+il sistema|⚙️|tante parti che lavorano insieme
+il cibo|🍲|quello che mangi|*
+personale|👤|solo mio, privato
+benvenuto|🤗|lo dici a chi arriva a casa tua
+finalmente|😮‍💨|dopo tanto tempo!
+la palla|⚽|rotonda, ci giochi con i piedi|*
+spiegare|👩‍🏫|far capire con le parole|*
+la gamba|🦵|ne hai due, per camminare|*
+girare|🔄|andare a destra o a sinistra
+piangere|😭|quando escono le lacrime|*
+il diritto|⚖️|quello che la legge ti dà: ho il ... di parlare
+la fretta|🏃|quando non hai tempo: devo correre!|*
+la lettera|✉️|A, B, C; o la mandi con un francobollo
+l'onore|🎖️|il rispetto degli altri
+contento|😊|felice
+oltre|➡️|più in là di, più di|*
+stupido|🤡|non intelligente
+il futuro|🔮|il tempo che deve ancora venire
+l'effetto|💥|quello che viene dopo una causa
+ridere|😂|fare "ah ah ah"
+la bocca|👄|ci metti il cibo
+il braccio|💪|tra la spalla e la mano
+crescere|🌱|diventare grande
+normale|😐|come sempre, non strano
+adorare|😍|amare moltissimo
+esistere|🌍|essere nel mondo: i fantasmi non esistono
+ovviamente|🙄|certo, è chiaro
+vendere|🏷️|dare una cosa e avere soldi
+creare|🎨|fare una cosa che prima non c'era
+gentile|🌷|buono con gli altri, che dice grazie|*
+circa|≈|più o meno: ... dieci persone|*
+la mattina|🌅|quando ti svegli e fai colazione|*
+giurare|🤚|promettere con forza che è vero
+il programma|📺|lo guardi in TV; o la lista di cose da fare
+nascere|👶|venire al mondo
+accadere|💥|succedere|*
+raccontare|📖|dire una storia agli altri|*
+la scena|🎭|una parte di un film
+la regola|📏|quello che si può e non si può fare
+dolce|🍰|come lo zucchero
+simile|👯|quasi uguale
+soltanto|☝️|solo: ho ... dieci euro|*
+proteggere|🛡️|tenere lontano dal pericolo
+la relazione|💑|il legame tra due persone
+guidare|🚗|portare la macchina|*
+l'incontro|🤝|quando due persone si vedono
+il consiglio|💡|dici a un amico che cosa è meglio fare
+la spalla|🤷|tra il collo e il braccio|*
+arrabbiarsi|😡|perdere la calma e gridare|*
+la ricerca|🔎|un lavoro per scoprire cose nuove|*
+terribile|😖|molto molto brutto
+valere|💰|avere un prezzo o un valore
+la pena|😔|dolore per un altro; vale la ... = è una buona idea
+la questione|❓|un problema di cui parlare
+mostrare|👉|far vedere
+il cavallo|🐴|un animale grande, ci sali e corre
+il dolore|🤕|lo senti quando ti fai male
+oppure|🔀|o: caffè ... tè?|*
+la lista|📝|la scrivi prima di fare la spesa
+ottenere|🏅|riuscire ad avere
+l'aereo|✈️|vola e porta le persone
+offrire|🎁|dare: il caffè lo pago io!
+la canzone|🎶|musica con le parole
+ormai|⌛|adesso è troppo tardi per cambiare|*
+povero|🥺|che ha pochi soldi
+generale|🌐|di tutti, non di uno solo: in ...
+lo zio|👨|il fratello di tuo padre o di tua madre|*
+il centro|🎯|la parte in mezzo
+semplicemente|👌|solo, in modo facile
+finché|⏳|fino al momento in cui|*
+il regalo|🎁|lo dai per il compleanno
+divertirsi|🥳|stare bene, ridere, giocare
+completamente|💯|del tutto
+spesso|🔁|molte volte|*
+la legge|⚖️|la regola di uno Stato
+incredibile|🤯|così strano che non ci credi
+mille|🔢|cento per dieci
+il vestito|👗|lo metti sul corpo
+la base|🧱|la parte sotto, che tiene tutto
+il segno|➕|un piccolo disegno: più, meno, una X
+interessante|🧐|che fa venire voglia di sapere
+caldo|🥵|non freddo
+l'uso|🔧|come si adopera una cosa
+pubblico|🏛️|di tutti, non privato
+il biglietto|🎫|lo compri per il treno o il cinema
+la linea|➖|un segno lungo e dritto
+il guaio|😬|un problema grosso|*
+ringraziare|🙏|dire "grazie"|*
+la decisione|⚖️|quando hai scelto che cosa fare
+l'occhiata|👀|uno sguardo veloce|*
+invitare|💌|dire: vieni alla mia festa!
+pericoloso|⚠️|che può farti male
+ritornare|🔙|venire di nuovo
+la zona|🗺️|una parte della città
+il negozio|🏪|ci compri le cose|*
+peggio|📉|più male|*
+la realtà|🌍|quello che è vero, non un sogno
+freddo|🥶|non caldo
+il rispetto|🙇|essere educati con gli altri
+suonare|🎸|fare musica con uno strumento|*
+il sole|☀️|giallo e caldo, nel cielo di giorno
+terzo|🥉|il numero tre della fila
+alzare|🏋️|portare in alto|*
+la posizione|📍|dove è una cosa
+distruggere|💥|rompere tutto
+la compagnia|👥|quando qualcuno sta con te
+il proposito|🎯|quello che vuoi fare; a ... = parlando di questo
+odiare|😡|il contrario di amare
+il luogo|📍|un posto
+il ritardo|⏰|quando arrivi dopo l'ora giusta|*
+l'addio|👋|un saluto per sempre
+l'animale|🐾|cane, gatto, cavallo
+notare|👀|vedere un particolare
+il bar|☕|ci bevi il caffè in piedi
+il casino|🤯|un grande disordine (parola di tutti i giorni)|*
+il contatto|📇|una persona che hai nel telefono
+l'anima|👻|la parte di te che non è corpo
+bisogna|📌|si deve, è necessario: ... partire presto|*
+cioè|💬|voglio dire, in altre parole|*
+il peccato|😔|che ...! = che cosa triste|*
+lo studio|📚|quando impari dai libri
+impossibile|🚫|che non si può fare
+il ragazzino|👦|un ragazzo ancora piccolo|*
+rompere|💔|fare in due pezzi
+intorno|⭕|da tutte le parti, in giro
+il video|📹|lo guardi su YouTube
+la lezione|👩‍🏫|un'ora con il professore
+svegliare|⏰|far aprire gli occhi a chi dorme|*
+il cervello|🧠|sta dentro la testa e pensa
+il coraggio|🦁|quando hai paura ma lo fai
+il documento|🪪|dice chi sei, con la foto
+lo schifo|🤢|quando una cosa è molto brutta: che ...!|*
+reale|🌍|vero, che esiste
+il compleanno|🎂|la festa del giorno in cui sei nato|*
+la sorpresa|🎁|una cosa che non aspettavi
+l'inglese|🇬🇧|la lingua di Londra
+sicuramente|✅|senza dubbio
+l'appartamento|🏢|una casa dentro un palazzo
+il corso|👩‍🏫|molte lezioni: un ... di cucina
+triste|😢|non felice
+la birra|🍺|gialla, con la schiuma|*
+il denaro|💶|i soldi|*
+il cellulare|📱|il telefono che porti in tasca
+il mare|🌊|acqua salata, ci fai il bagno d'estate
+il livello|📶|il punto dove sei: ... uno, ... due
+la serata|🌃|il tempo dopo cena|*
+la richiesta|🙋|quando chiedi una cosa
+otto|8️⃣|sette più uno
+calmare|😌|far stare tranquillo
+addosso|🧥|sul corpo: ho ... una giacca|*
+la fame|🤤|la senti quando vuoi mangiare|*
+né|🚫|e non: ... carne ... pesce
+scommettere|🎰|dire: chi perde paga!|*
+la forma|🔺|rotonda, quadrata...
+la scarpa|👟|la metti al piede|*
+rischiare|🎲|fare una cosa pericolosa
+lo spazio|🌌|un posto vuoto; o dove sono le stelle
+il pranzo|🍝|si mangia a metà giornata|*
+l'occasione|🍀|un buon momento per fare una cosa
+riguardare|🔗|parlare di: questo ti riguarda|*
+l'azione|🎬|una cosa che fai
+fortunato|🍀|a cui succedono cose belle
+la fronte|🤔|sopra gli occhi; di ... a = davanti a
+intelligente|🤓|che capisce in fretta
+la salute|💚|quando il corpo sta bene; o quando bevi: ...!
+la borsa|👜|ci metti telefono e chiavi
+contare|🔢|dire uno, due, tre...
+il silenzio|🤫|quando non c'è nessun rumore
+altrimenti|🔀|se no: corri, ... perdi il treno|*
+il ricordo|🖼️|una cosa del passato che hai nella mente|*
+il cambio|🔄|quando dai una cosa per un'altra
+la stella|⭐|brilla di notte nel cielo
+scendere|⬇️|andare giù|*
+tale|👉|così, di questo tipo
+necessario|📌|che serve per forza
+il presente|🎯|il tempo di adesso
+costruire|🏗️|fare una casa o un ponte
+la visita|🩺|quando vai a trovare un amico, o dal medico
+il direttore|👔|il capo di una scuola o di un ufficio
+peggiore|📉|più cattivo di tutti|*
+il test|📝|domande per vedere che cosa sai
+il progetto|📐|un'idea con un piano per farla
+basso|🐁|non alto
+indossare|👕|avere addosso un vestito|*
+l'albero|🌳|ha foglie e rami
+il computer|💻|ha una tastiera e uno schermo
+malato|🤒|che non sta bene
+il pericolo|⚠️|quando puoi farti male
+il muro|🧱|una casa ne ha quattro
+il lato|◀️|una parte: destra o sinistra
+la speranza|🌈|quando credi che andrà bene
+stamattina|🌅|la prima parte di oggi|*
+dunque|➡️|quindi|*
+infatti|👍|è vero, ecco la prova: è malato, ... tossisce|*
+buonanotte|🌙|lo dici prima di dormire
+il dubbio|🤔|quando non sei sicuro
+il vento|🌬️|aria che si muove forte
+il risultato|🏁|3 a 2: il ... della partita
+certamente|👍|sì, senza dubbio
+la partita|⚽|due squadre che giocano
+entro|⏳|non più tardi di: ... domani|*
+il dito|☝️|ne hai cinque per mano
+ovunque|🌍|in ogni posto|*
+il club|🎾|un gruppo di persone con la stessa passione
+responsabile|👮|che deve pensare a una cosa o a una persona
+spaventare|👻|far paura a qualcuno
+l'oro|🥇|un metallo giallo e prezioso
+convincere|🗣️|far cambiare idea a qualcuno
+l'esempio|💬|un caso per spiegare: per ...
+innamorarsi|😍|iniziare ad amare qualcuno
+assicurare|✅|dire: è proprio vero
+tagliare|✂️|fare a pezzi con il coltello|*
+la finestra|🪟|la apri per far entrare aria|*
+il professore|👨‍🏫|insegna a scuola
+la possibilità|🤞|quando una cosa può succedere
+la fila|🧍🧍|tante persone una dietro l'altra
+la chiesa|⛪|ci vai la domenica a pregare|*
+salire|⬆️|andare su: ... le scale|*
+buttare|🗑️|mettere nella spazzatura|*
+il compito|📓|quello che devi fare a casa per la scuola|*
+affatto|🚫|per niente: non è ... vero|*
+perdonare|🕊️|non essere più arrabbiato con qualcuno
+la regina|👑|la moglie del re
+finto|🎭|non vero|*
+il locale|🍹|un bar o un ristorante|*
+attaccare|📌|unire due cose con la colla; o andare contro
+risolvere|🧩|trovare la soluzione
+baciare|💋|toccare con le labbra
+studiare|📖|stare sui libri per imparare
+comune|👥|di tutti; non raro
+rovinare|💥|far diventare brutto|*
+lo spettacolo|🎭|lo vedi a teatro
+meraviglioso|🌈|bellissimo
+scomparire|💨|non farsi più vedere
+il pensiero|💭|quello che hai nella testa
+mica|🚫|non è vero che: non sono ... stupido!|*
+meritare|🏅|avere il diritto a un premio
+ricco|🤑|che ha molti soldi
+la banca|🏦|ci metti i soldi
+sinistra|⬅️|il contrario di destra|*
+la classe|🏫|gli studenti di una stanza della scuola
+enorme|🐋|molto molto grande
+comportarsi|😇|agire bene o male con gli altri
+orribile|🤮|bruttissimo
+il compagno|🧑‍🤝‍🧑|chi sta con te a scuola, o nella vita
+la stagione|🍂|estate, autunno, inverno, primavera|*
+il tavolo|🪑|ci mangi sopra, ha quattro gambe|*
+sistemare|🧹|mettere in ordine|*
+il governo|🏛️|decide le cose dello Stato
+il fiore|🌸|profuma e ha i colori
+la calma|😌|quando sei tranquillo
+il segnale|🚦|ti dice che cosa fare per strada
+impazzire|🤪|diventare matto|*
+il colore|🎨|rosso, blu, verde
+il discorso|🎤|molte parole davanti a tante persone
+desiderare|🌠|volere tanto
+il pesce|🐟|vive nell'acqua
+falso|🎭|non vero
+l'esperienza|🧗|quello che impari quando fai le cose
+ammettere|😳|dire: sì, sono stato io
+l'hotel|🏨|ci dormi in vacanza
+vuoto|🕳️|senza niente dentro|*
+l'immagine|🖼️|una figura, una foto
+il ballo|💃|lo fai con la musica
+la pelle|🖐️|copre tutto il corpo
+l'arte|🎨|quadri, musica, statue
+unito|🔗|insieme, non diviso
+il fatto|📌|una cosa che è successa davvero
+la carne|🥩|viene dalla mucca o dal pollo
+riconoscere|💡|vedere e sapere chi è
+stanotte|🌙|quando dormiamo, tra oggi e domani|*
+il pomeriggio|🌤️|tra il pranzo e la sera|*
+sveglio|👀|che non dorme|*
+la differenza|🔀|quello che non è uguale tra due cose
+il pianeta|🪐|la Terra, Marte...
+la scatola|📦|un oggetto dove metti altre cose|*
+il giornale|📰|ci leggi le notizie|*
+la condizione|📋|come sta una cosa; o "sì, ma solo se"
+insegnare|👩‍🏫|far imparare agli altri
+il volo|🛫|un viaggio in aereo
+la luna|🌕|bianca, nel cielo di notte
+l'edificio|🏢|una casa grande, una scuola, un palazzo
+la cucina|🍳|la stanza dove prepari da mangiare
+sparire|💨|non farsi più vedere|*
+colpevole|👉|che ha fatto una cosa contro la legge
+il vino|🍷|rosso o bianco, si fa con l'uva
+arrivederci|👋|lo dici quando vai via, in modo gentile|*
+l'ospite|🛋️|una persona invitata a casa tua
+innocente|😇|che non ha fatto niente di male
+attraverso|🌉|da una parte all'altra
+il caffè|☕|nero e caldo, lo bevi la mattina

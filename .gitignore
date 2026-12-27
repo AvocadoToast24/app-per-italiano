@@ -1,0 +1,4 @@
+dati/grezzi/
+trascrizioni/*
+!trascrizioni/LEGGIMI.txt
+__pycache__/
