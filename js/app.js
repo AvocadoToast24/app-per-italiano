@@ -43,11 +43,19 @@ async function benvenuto() {
     <div class="gruppo"><button class="btn forte larga" data-a="test">Scopri il tuo livello</button>
     <button class="btn larga" data-a="zero">Parto da zero</button></div>`,
     { test: faiTest, zero() { dati.livello = { da: 1, liv: 1, data: A.giorno() }; A.salva(); vai("oggi"); },
-      prova() { V.parla("Ciao! Come stai? Andiamo a prendere un caffè?"); } }, { piena: true });
+      prova: () => provaVoce("Ciao! Come stai? Andiamo a prendere un caffè?") }, { piena: true });
   const ok = await V.pronta(), p = document.getElementById("audio");
-  if (p) p.innerHTML = ok ? '<button class="btn larga" data-a="prova">🔊 Prova la voce</button>' : esc(SENZA_VOCE);
+  if (p) p.innerHTML = ok ? '<button class="btn larga" data-a="prova">🔊 Prova la voce</button><span id="aiuto" role="status"></span>' : esc(SENZA_VOCE);
 }
 const SENZA_VOCE = "Su questo telefono non trovo una voce italiana. Apri le impostazioni del telefono, cerca “sintesi vocale” e scarica l'italiano. Puoi studiare anche senza audio.";
+
+// a muted phone still reports "playing", so after the sound we always say what to check
+function provaVoce(frase) {
+  const p = document.getElementById("aiuto"); if (p) p.textContent = "";
+  V.parla(frase, { esito: ok => { if (p) p.innerHTML = ok
+    ? "<b>Non senti niente?</b> 🔔 Togli la modalità silenziosa. 🔊 Alza il volume. 🎧 Guarda se le cuffie sono collegate."
+    : "<b>La voce non parte.</b> Apri le impostazioni del telefono, cerca “sintesi vocale” e scarica una voce italiana. Poi chiudi e riapri l'app."; } });
+}
 
 /* ---------- placement test ---------- */
 function faiTest() {
@@ -212,13 +220,13 @@ async function opzioni() {
     <label for="nuove">Parole nuove al giorno</label><select id="nuove">${[0, 5, 10, 15, 20].map(n => `<option ${n === dati.imp.nuove ? "selected" : ""}>${n}</option>`).join("")}</select>
     <label for="voce">Voce</label><select id="voce"><option value="">Cerco le voci…</option></select>
     <label for="vel">Velocità della voce</label><input type="range" id="vel" min="0.6" max="1.1" step="0.05" value="${dati.imp.velocita}">
-    <button class="btn larga" data-a="prova">🔊 Prova la voce</button>
+    <button class="btn larga" data-a="prova">🔊 Prova la voce</button><span id="aiuto" role="status"></span>
     <h2>I tuoi progressi</h2><p class="piano">Sono solo su questo dispositivo. Salva una copia ogni tanto, o per passare a un altro telefono.</p>
     <div class="gruppo"><button class="btn larga" data-a="esporta">Salva una copia</button>
     <label class="btn larga" style="margin:0" for="file">Apri una copia</label><input type="file" id="file" accept=".json,application/json" hidden></div>
     <h2>Ricomincia</h2><div class="gruppo"><button class="btn larga" data-a="test">Rifai il test di livello</button><button class="btn male larga" data-a="via">Cancella tutto</button></div>
     <h2>Grazie a</h2><p class="piano">Frasi: molte vengono da <a href="https://tatoeba.org" rel="noopener">Tatoeba</a> (CC BY 2.0). Frequenza delle parole: <a href="https://github.com/hermitdave/FrequencyWords" rel="noopener">FrequencyWords</a> (CC BY-SA 4.0). Ripasso: FSRS.</p>`,
-    { prova: () => { if (!V.parla("Ciao! Che si mangia oggi? Ho una fame!")) di(SENZA_VOCE); },
+    { prova: () => provaVoce("Ciao! Che si mangia oggi? Ho una fame!"),
       test: faiTest,
       esporta() {
         const a = document.createElement("a"), u = URL.createObjectURL(new Blob([A.esporta()], { type: "application/json" }));

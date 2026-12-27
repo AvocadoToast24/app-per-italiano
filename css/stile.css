@@ -92,7 +92,9 @@ textarea{min-height:96px;font-size:16px}
 label{display:block;font-weight:600;margin:20px 0 6px}
 input[type=range]{width:100%;accent-color:var(--blu);height:36px}
 .gruppo{display:grid;gap:10px;margin:10px 0}
+#aiuto:not(:empty){display:block;margin-top:12px}
 .nota{background:var(--panel);border-radius:12px;padding:14px 16px;margin:14px 0}
+.nota .btn{background:var(--bg)}
 
 #barra{position:fixed;inset:auto 0 0;display:grid;grid-template-columns:repeat(3,1fr);max-width:620px;margin:0 auto;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 #barra[hidden]{display:none}
