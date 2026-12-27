@@ -36,25 +36,21 @@ function velata(v) {
 }
 
 /* ---------- first visit ---------- */
-async function benvenuto() {
+function benvenuto() {
   schermo(`${scena()}<h1>Ciao! Impariamo l'italiano in italiano.</h1>
     <p>Qui non c'è nessuna traduzione. Guardi, ascolti, parli.</p>
-    <p id="audio" class="nota">Cerco una voce italiana…</p>
+    <div class="nota"><button class="btn larga" data-a="prova">🔊 Prova la voce</button><span id="aiuto" role="status"></span></div>
     <div class="gruppo"><button class="btn forte larga" data-a="test">Scopri il tuo livello</button>
     <button class="btn larga" data-a="zero">Parto da zero</button></div>`,
     { test: faiTest, zero() { dati.livello = { da: 1, liv: 1, data: A.giorno() }; A.salva(); vai("oggi"); },
       prova: () => provaVoce("Ciao! Come stai? Andiamo a prendere un caffè?") }, { piena: true });
-  const ok = await V.pronta(), p = document.getElementById("audio");
-  if (p) p.innerHTML = ok ? '<button class="btn larga" data-a="prova">🔊 Prova la voce</button><span id="aiuto" role="status"></span>' : esc(SENZA_VOCE);
 }
-const SENZA_VOCE = "Su questo telefono non trovo una voce italiana. Apri le impostazioni del telefono, cerca “sintesi vocale” e scarica l'italiano. Puoi studiare anche senza audio.";
-
 // a muted phone still reports "playing", so after the sound we always say what to check
 function provaVoce(frase) {
   const p = document.getElementById("aiuto"); if (p) p.textContent = "";
   V.parla(frase, { esito: ok => { if (p) p.innerHTML = ok
-    ? "<b>Non senti niente?</b> 🔔 Togli la modalità silenziosa. 🔊 Alza il volume. 🎧 Guarda se le cuffie sono collegate."
-    : "<b>La voce non parte.</b> Apri le impostazioni del telefono, cerca “sintesi vocale” e scarica una voce italiana. Poi chiudi e riapri l'app."; } });
+    ? "<b>Non senti niente?</b> 🔊 Alza il volume. 🎧 Guarda se le cuffie sono collegate. 🔔 Togli la modalità silenziosa."
+    : "<b>La voce non parte.</b> Guarda se c'è internet. Poi chiudi e riapri l'app."; } });
 }
 
 /* ---------- placement test ---------- */
@@ -134,7 +130,7 @@ function sessione(quanteNuove) {
     scrollTo(0, 0);
   }
   function presenta(id) {
-    const v = M.perId.get(id), frase = v.s[0][1], audio = v.t === "e" ? frase : `${M.mostra(v)}. ${frase}`;
+    const v = M.perId.get(id), frase = v.s[0][1], audio = v.t === "e" ? frase : [M.mostra(v), frase];
     const ok = () => { M.impara(id); imparate.add(id); fatte++; coda.splice(Math.min(3, coda.length), 0, { id }); controlla(); avanti(); };
     const nota = () => { M.giaNota(id); fatte++;
       const altra = M.prossimeNuove(coda.filter(c => c.nuova).length + 1).find(i => !coda.some(c => c.id === i)); // swap in another word
@@ -207,25 +203,24 @@ function parole() {
   schermo(`<h1>Parole</h1><input type="search" id="cerca" placeholder="Cerca una parola" aria-label="Cerca una parola" autocapitalize="off" value="${esc(cerca)}">
     <div class="filtri">${Object.entries(FILTRI).map(([k, n]) => `<button data-a="filtra" data-f="${k}" aria-pressed="${k === filtro}">${n}</button>`).join("")}</div><div id="lista">${lista()}</div>`,
     { filtra(b) { filtro = b.dataset.f; cerca = ""; parole(); },
-      senti: b => V.parla(M.perId.get(b.dataset.id).s.map(s => s[1]).join(" ")),
+      senti: b => V.parla(M.perId.get(b.dataset.id).s.map(s => s[1])),
       metti(b) { M.aggiungi(b.dataset.id); di("Fatto: è nel mazzo."); controlla(); ridisegna(); },
       so(b) { M.giaNota(b.dataset.id); di("Bene! Non te la chiedo più."); controlla(); ridisegna(); } });
   document.getElementById("cerca").addEventListener("input", e => { cerca = e.target.value; ridisegna(); });
 }
 
 /* ---------- options ---------- */
-async function opzioni() {
+function opzioni() {
   let sicuro = false;
   schermo(`<h1>Opzioni</h1>
     <label for="nuove">Parole nuove al giorno</label><select id="nuove">${[0, 5, 10, 15, 20].map(n => `<option ${n === dati.imp.nuove ? "selected" : ""}>${n}</option>`).join("")}</select>
-    <label for="voce">Voce</label><select id="voce"><option value="">Cerco le voci…</option></select>
     <label for="vel">Velocità della voce</label><input type="range" id="vel" min="0.6" max="1.1" step="0.05" value="${dati.imp.velocita}">
     <button class="btn larga" data-a="prova">🔊 Prova la voce</button><span id="aiuto" role="status"></span>
     <h2>I tuoi progressi</h2><p class="piano">Sono solo su questo dispositivo. Salva una copia ogni tanto, o per passare a un altro telefono.</p>
     <div class="gruppo"><button class="btn larga" data-a="esporta">Salva una copia</button>
     <label class="btn larga" style="margin:0" for="file">Apri una copia</label><input type="file" id="file" accept=".json,application/json" hidden></div>
     <h2>Ricomincia</h2><div class="gruppo"><button class="btn larga" data-a="test">Rifai il test di livello</button><button class="btn male larga" data-a="via">Cancella tutto</button></div>
-    <h2>Grazie a</h2><p class="piano">Frasi: molte vengono da <a href="https://tatoeba.org" rel="noopener">Tatoeba</a> (CC BY 2.0). Frequenza delle parole: <a href="https://github.com/hermitdave/FrequencyWords" rel="noopener">FrequencyWords</a> (CC BY-SA 4.0). Ripasso: FSRS.</p>`,
+    <h2>Grazie a</h2><p class="piano">Frasi: molte vengono da <a href="https://tatoeba.org" rel="noopener">Tatoeba</a> (CC BY 2.0). Frequenza delle parole: <a href="https://github.com/hermitdave/FrequencyWords" rel="noopener">FrequencyWords</a> (CC BY-SA 4.0). Ripasso: FSRS. Voci sintetiche: Supertonic 3 e Kokoro.</p>`,
     { prova: () => provaVoce("Ciao! Che si mangia oggi? Ho una fame!"),
       test: faiTest,
       esporta() {
@@ -236,15 +231,12 @@ async function opzioni() {
   const on = (id, f) => document.getElementById(id).addEventListener("change", f);
   on("nuove", e => { dati.imp.nuove = +e.target.value; A.salva(); });
   on("vel", e => { dati.imp.velocita = +e.target.value; A.salva(); V.parla("Va bene così?"); });
-  on("voce", e => { dati.imp.voce = e.target.value; A.salva(); V.parla("Ciao, questa è la mia voce."); });
   on("file", async e => {
     const f = e.target.files[0]; if (!f) return;
     try { const ok = A.importa(await f.text()); di(ok ? "Fatto! I tuoi progressi sono tornati." : "Ho letto la copia, ma non riesco a salvarla."); vai("oggi"); }
     catch { di("Non riesco a leggere questo file. È una copia di questa app?"); }
     e.target.value = "";
   });
-  await V.pronta(); const s = document.getElementById("voce");
-  if (s) s.innerHTML = V.vociItaliane().map(v => `<option value="${esc(v.voiceURI)}" ${v.voiceURI === dati.imp.voce ? "selected" : ""}>${esc(v.name)}</option>`).join("") || '<option value="">Nessuna voce italiana</option>';
 }
 
 /* ---------- navigation ---------- */

@@ -1,4 +1,5 @@
-// Italian audio with the voice installed on the device.
+// Italian audio. First choice: the recorded clips in audio/ (they also play in silent mode).
+// If a clip is missing, or you are offline and never played it, the phone's own voice reads instead.
 import { dati } from "./archivio.js";
 const sint = globalThis.speechSynthesis;
 let voci = [];
@@ -6,22 +7,18 @@ function aggiorna() { voci = (sint?.getVoices() || []).filter(v => /^it([-_]|$)/
 if (sint) { aggiorna(); sint.addEventListener?.("voiceschanged", aggiorna); }
 
 const BUONE = /natural|premium|enhanced|neural|migliorat|siri|google|federica|alice|emma|luca/i;
-export function vociItaliane() {
+function vociItaliane() {
   return [...voci].sort((a, b) => BUONE.test(b.name) - BUONE.test(a.name) || a.name.localeCompare(b.name));
-}
-// browsers load the voice list late: wait a moment before deciding there is none
-export async function pronta(ms = 1500) {
-  const fine = Date.now() + ms;
-  while (sint && !voci.length && Date.now() < fine) { await new Promise(r => setTimeout(r, 100)); aggiorna(); }
-  return voci.length > 0;
 }
 let ora = null, turno = 0; // "ora" keeps the utterance alive: some browsers drop it mid-sentence otherwise
 const mute = new Set();    // voices the phone lists but that never start (often: not downloaded)
+let fermata = 0;          // when we last really interrupted the phone voice
+function ferma() { if (sint?.speaking || sint?.pending) { sint.cancel(); fermata = Date.now(); } }
 // esito(true) when sound starts, esito(false) when no Italian voice would start
-export function parla(testo, { velocita = dati.imp.velocita, esito } = {}) {
+function sintesi(testo, { velocita = dati.imp.velocita, esito } = {}) {
   if (!sint) { esito?.(false); return false; }
   const mio = ++turno, frase = testo.replace(/[{}]/g, "");
-  const scelta = () => voci.find(v => v.voiceURI === dati.imp.voce && !mute.has(v.voiceURI)) || vociItaliane().find(v => !mute.has(v.voiceURI));
+  const scelta = () => vociItaliane().find(v => !mute.has(v.voiceURI));
   const prova = (v, resto) => {
     if (mio !== turno) return;
     const u = ora = new SpeechSynthesisUtterance(frase);
@@ -44,8 +41,42 @@ export function parla(testo, { velocita = dati.imp.velocita, esito } = {}) {
   };
   // Safari can lose a phrase spoken right after cancel(), so cancel only when needed and then wait.
   // With nothing playing, speak at once: iPhones only allow the first sound directly inside a tap.
-  if (sint.speaking || sint.pending) { sint.cancel(); setTimeout(() => prova(scelta(), 2), 250); }
+  ferma();
+  if (Date.now() - fermata < 250) setTimeout(() => prova(scelta(), 2), 250);
   else prova(scelta(), 2);
   return voci.length > 0;
 }
-export const zitto = () => { turno++; sint?.cancel(); };
+
+/* ---------- recorded clips ---------- */
+// text -> file name; strumenti/3_registra.py uses the same hash (FNV-1a, 32 bit)
+export function clip(testo) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < testo.length; i++) h = Math.imul(h ^ testo.charCodeAt(i), 0x01000193) >>> 0;
+  const n = h.toString(16).padStart(8, "0");
+  return `audio/${n.slice(0, 2)}/${n}.mp3`;
+}
+const lettore = new Audio(); // one player for everything: iPhones only unlock the player you tapped for
+export function zitto() {
+  turno++; ferma();
+  lettore.onended = lettore.onerror = lettore.onplaying = null; lettore.pause();
+}
+// testo: one text, or a list to read one after the other
+export function parla(testo, { esito } = {}) {
+  zitto();
+  const fila = [testo].flat().map(t => t.replace(/[{}]/g, "")), mio = turno;
+  const suona = i => {
+    if (mio !== turno || i >= fila.length) return;
+    let caduto = false;
+    const riserva = () => { if (caduto || mio !== turno) return; caduto = true; sintesi(fila.slice(i).join(" "), { esito }); };
+    lettore.onplaying = () => { if (!i) esito?.(true); };
+    lettore.onended = () => setTimeout(() => suona(i + 1), 220);
+    lettore.onerror = riserva;
+    lettore.src = clip(fila[i]);
+    lettore.defaultPlaybackRate = lettore.playbackRate = dati.imp.velocita;
+    lettore.play().catch(e => {
+      if (e.name === "NotAllowedError") { if (mio === turno && !i) esito?.(false); } // no tap yet: stay quiet, the button works
+      else if (e.name !== "AbortError") riserva();
+    });
+  };
+  suona(0);
+}
