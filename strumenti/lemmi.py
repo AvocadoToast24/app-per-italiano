@@ -22,3 +22,8 @@ def base(forma, lemma, pos):
             if noto(c) and re.search(r"(are|ere|ire|rre)$", c): return CORR["lemmi"].get(c, c)
     if not (noto(l) and simplemma.lemmatize(l, "it") == l): l = simplemma.lemmatize(f, "it").lower()
     return CORR["lemmi"].get(l, l)
+
+def correggi_frasi(frasi):
+    """[[id, sentence]]: repair language mistakes (same id), replace wrong or odd sentences with ours (id 0)."""
+    a, b = CORR["frasi_corrette"], CORR["frasi_nuove"]
+    return [[0, b[str(i)]] if str(i) in b else [i, a.get(str(i), t)] for i, t in frasi]

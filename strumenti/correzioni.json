@@ -1,1 +1,37 @@
-{"forme":{},"lemmi":{}}
+{
+ "forme": {},
+ "lemmi": {},
+ "frasi_corrette": {
+  "5588173": "Ecco in che modo ho {risolto} questi problemi.",
+  "2522563": "Ecco i primi segni di {pazzia}.",
+  "4586795": "Ho {cercato} dappertutto un piccolo appartamento.",
+  "6903211": "Lei mi stava {insegnando} a guidare.",
+  "6955892": "Non mi piacciono le nostre {tradizioni}.",
+  "5982442": "Non so se possiamo farlo {oppure} no.",
+  "4929255": "Lui ha un {ruolo} importante, quasi centrale.",
+  "3059189": "La natura ha un {ruolo} importante nella nostra vita.",
+  "6594852": "Ho una {moglie} giovane e bella, e sono felice.",
+  "5385517": "È un uomo molto {pigro}.",
+  "7776166": "Qual è la tua {stagione} preferita?",
+  "4264762": "Qual è lo {scopo} del suo viaggio?",
+  "8726737": "Qual era la tua {strategia}?",
+  "5392603": "Sai quali sono i {limiti} di velocità qui?",
+  "3320135": "Ho la pressione un po' {bassa}.",
+  "3320139": "Ho la {pressione} alta.",
+  "6361716": "Ho sentito che adesso sei un grande {capo}.",
+  "10004774": "Non riesco a toccare le {dita} dei piedi."
+ },
+ "frasi_nuove": {
+  "5882927": "C'è una {fila} lunghissima alla cassa.",
+  "5620804": "Ehi, fai la {fila} come tutti!",
+  "621174": "Oggi gli autobus sono molto {lenti}.",
+  "2696696": "Perché sei così {lenta} oggi?",
+  "5520407": "Ti amo, {perciò} ti aspetto.",
+  "4384551": "Mia {moglie} cucina meglio di me.",
+  "4261402": "Non mi dire la {fine} del film!",
+  "6791499": "Questa {rosa} ha un profumo buonissimo.",
+  "6298594": "I bambini sono seduti in {cerchio}.",
+  "2846145": "Roma è la {capitale} d'Italia.",
+  "2863370": "La {cameriera} ci porta il conto."
+ }
+}

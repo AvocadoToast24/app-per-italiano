@@ -2,7 +2,7 @@
 usage: python 2_costruisci.py it_50k.txt forme.json frasi.jsonl ita_sentences_detailed.tsv.bz2"""
 import bz2, json, math, re, sys, collections, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from lemmi import base, noto
+from lemmi import base, noto, correggi_frasi
 import simplemma
 RAD = pathlib.Path(__file__).parent.parent; SORG = RAD / "dati/sorgenti"
 ART = re.compile(r"^(?:(il|lo|la|i|gli|le) |(l'))", re.I)
@@ -138,7 +138,7 @@ voci_ord = sorted(range(len(voci)), key=lambda i: -voci[i]["f"])
 print("last ranks:", [voci[i]["p"] for i in voci_ord[-60:]])
 for r, i in enumerate(voci_ord, 1):
     v = voci[i]; fo = [w for w, _ in forme[i].most_common(7) if w != v["nudo"]] if v["tipo"] != "a" or len(forme[i]) > 1 else []
-    out.append({"id": v["p"], "r": r, "e": v["e"], "d": v["d"], "t": v["tipo"], "f": fo[:6], "s": v["s"], **({"q": 1} if v["test"] else {})})
+    out.append({"id": v["p"], "r": r, "e": v["e"], "d": v["d"], "t": v["tipo"], "f": fo[:6], "s": correggi_frasi(v["s"]), **({"q": 1} if v["test"] else {})})
 (RAD / "dati/parole.json").write_text("[\n" + ",\n".join(json.dumps(o, ensure_ascii=False, separators=(",", ":")) for o in out) + "\n]\n", encoding="utf8")
 esp = []
 for r in (SORG / "espressioni.txt").read_text(encoding="utf8").splitlines():

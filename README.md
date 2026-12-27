@@ -45,5 +45,5 @@ python strumenti/3_registra.py controlla parakeet 0 1 MODELLI rapporto.jsonl
 Existing clips are skipped. The last command has a speech recogniser write down each clip, so bad ones stand out. Models come from the k2-fsa/sherpa-onnx releases (`tts-models`, `asr-models`); the script's header says which library version each needs. If you replace a clip that is already online, raise the number of `SUONI` in `sw.js`, or phones keep the old one.
 
 ## Credits
-Sentences: [Tatoeba](https://tatoeba.org), CC BY 2.0. The first value of each entry in `s` is the sentence number: `tatoeba.org/sentences/show/<number>`; 0 means written for this app.
+Sentences: [Tatoeba](https://tatoeba.org), CC BY 2.0. The first value of each entry in `s` is the sentence number: `tatoeba.org/sentences/show/<number>`; 0 means written for this app. A few sentences were corrected (`strumenti/correzioni.json`).
 Frequencies: [FrequencyWords](https://github.com/hermitdave/FrequencyWords), CC BY-SA 4.0. Scheduling: [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs), MIT. Font: Titillium Web, SIL OFL. Voices (synthetic): Supertonic 3 (OpenRAIL-M) and Kokoro (Apache 2.0).
