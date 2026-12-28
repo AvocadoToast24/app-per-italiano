@@ -21,6 +21,10 @@ Open the link, then use *Add to Home Screen* **before** you start studying: on i
 | `dati/sorgenti/frasi_scartate.txt` | pieces of sentences never to use |
 | `dati/*.json` | built files the app reads; don't edit by hand |
 | `audio/` | recorded clips, named by a hash of their text; missing clip = the phone's own voice reads |
+| `dati/lezioni.json` | the lessons: `g` look, `s` listen and choose (first picture is right), `c` build, `p` speak, `storia`, `q` yes/no |
+| `js/lezioni.js` | loads lessons and enforces the rule: one new word per "look" step, none anywhere else |
+| `js/corso.js` | plays a lesson |
+| `js/figure.js` | draws every picture and the story scenes |
 | `js/voce.js` | plays the clips |
 | `js/mazzo.js` | the deck and FSRS scheduling |
 | `js/archivio.js` | saving, export, import |

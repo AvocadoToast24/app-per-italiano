@@ -32,6 +32,11 @@ def testi():
     for i, x in enumerate(voci[0] + voci[1]):
         for j, s in [(0, x.get("p", x["id"]))] + [(j, re.sub(r"[{}]", "", s)) for j, (_, s) in enumerate(x["s"])]:
             out.setdefault(s, "BCD"[(i + j) % 3]); turno[s] = min(j, turno.get(s, 9))
+    for lez in json.loads((QUI / "dati/lezioni.json").read_text("utf8")):   # lessons: voices take turns, line by line
+        fr = []
+        for x in lez["passi"]:
+            fr += [f for f, _ in x.get("g", []) + x.get("storia", [])] + ([" ".join(x["c"]) + "."] if "c" in x else []) + [x[k] for k in "spq" if k in x]
+        for i, s in enumerate(dict.fromkeys(re.sub(r"[{}]", "", f) for f in fr)): out.setdefault(s, "BCD"[i % 3]); turno.setdefault(s, 0)
     nomi = {nome(t) for t in out}
     assert len(nomi) == len(out), "two texts share a file name"
     return sorted(out.items(), key=lambda x: turno[x[0]])

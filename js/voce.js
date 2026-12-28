@@ -15,7 +15,7 @@ const mute = new Set();    // voices the phone lists but that never start (often
 let fermata = 0;          // when we last really interrupted the phone voice
 function ferma() { if (sint?.speaking || sint?.pending) { sint.cancel(); fermata = Date.now(); } }
 // esito(true) when sound starts, esito(false) when no Italian voice would start
-function sintesi(testo, { velocita = dati.imp.velocita, esito } = {}) {
+function sintesi(testo, { velocita = dati.imp.velocita, esito, fine } = {}) {
   if (!sint) { esito?.(false); return false; }
   const mio = ++turno, frase = testo.replace(/[{}]/g, "");
   const scelta = () => vociItaliane().find(v => !mute.has(v.voiceURI));
@@ -33,7 +33,8 @@ function sintesi(testo, { velocita = dati.imp.velocita, esito } = {}) {
       else { mute.clear(); esito?.(false); }
     };
     u.lang = "it-IT"; u.rate = velocita; if (v) u.voice = v;
-    u.onstart = u.onend = () => chiudi(true);
+    u.onstart = () => chiudi(true);
+    u.onend = () => { chiudi(true); if (mio === turno) fine?.(); };
     // "not-allowed" = the browser wants a tap first, so the voice itself is fine
     u.onerror = e => { if (/interrupted|canceled/.test(e.error)) return; if (e.error === "not-allowed") { finito = true; clearTimeout(attesa); esito?.(false); } else chiudi(false); };
     const attesa = setTimeout(() => chiudi(sint.speaking && !sint.pending), 3000);
@@ -61,14 +62,16 @@ export function zitto() {
   lettore.onended = lettore.onerror = lettore.onplaying = null; lettore.pause();
 }
 // testo: one text, or a list to read one after the other
-export function parla(testo, { esito } = {}) {
+// esito(ok) = did sound start; passo(i) = text i starts; fine() = everything was read
+export function parla(testo, { esito, passo, fine } = {}) {
   zitto();
   const fila = [testo].flat().map(t => t.replace(/[{}]/g, "")), mio = turno;
   const suona = i => {
-    if (mio !== turno || i >= fila.length) return;
+    if (mio !== turno) return;
+    if (i >= fila.length) return fine?.();
     let caduto = false;
-    const riserva = () => { if (caduto || mio !== turno) return; caduto = true; sintesi(fila.slice(i).join(" "), { esito }); };
-    lettore.onplaying = () => { if (!i) esito?.(true); };
+    const riserva = () => { if (caduto || mio !== turno) return; caduto = true; sintesi(fila.slice(i).join(" "), { esito, fine }); };
+    lettore.onplaying = () => { if (!i) esito?.(true); passo?.(i); };
     lettore.onended = () => setTimeout(() => suona(i + 1), 220);
     lettore.onerror = riserva;
     lettore.src = clip(fila[i]);

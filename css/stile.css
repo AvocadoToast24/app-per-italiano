@@ -9,6 +9,7 @@
   --ocra:light-dark(#efb040,#a26e1c);--rosa:light-dark(#e58f78,#8a4a40);--persiana:light-dark(#2c6e63,#1b463f);
   --lume:light-dark(#36597c,#ffd989);--filo:light-dark(#4c5f74,#6d84a4);--sole:light-dark(#ffe08a,#e8edf6)}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Titillium,"Trebuchet MS",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 main{max-width:620px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 20px calc(96px + env(safe-area-inset-bottom))}
@@ -38,10 +39,6 @@ mark{background:none;color:var(--rosso);font-weight:600}
 @media(prefers-reduced-motion:reduce){.vento{animation:none}}
 .conti{display:flex;gap:28px;margin:14px 0 20px}
 .conti b{display:block;font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
-.livelli{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:10px 0 8px}
-.livelli i{height:14px;border-radius:4px;background:var(--panel);overflow:hidden}
-.livelli i::before{content:"";display:block;height:100%;width:var(--p);background:var(--blu)}
-.livelli i.qui{outline:2px solid var(--rosso);outline-offset:1px}
 
 /* cards */
 .testa{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:12px;margin-bottom:16px}
@@ -64,6 +61,42 @@ mark{background:none;color:var(--rosso);font-weight:600}
 .voti small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
 .voti [data-v="1"]{box-shadow:inset 0 -5px 0 var(--rosso)}.voti [data-v="2"]{box-shadow:inset 0 -5px 0 var(--ocra)}
 .voti [data-v="3"]{box-shadow:inset 0 -5px 0 var(--blu)}.voti [data-v="4"]{box-shadow:inset 0 -5px 0 var(--persiana)}
+
+/* lessons: the picture is the lesson, so it takes the room */
+.fig{display:block;width:100%;aspect-ratio:5/4;border-radius:14px;stroke:none}
+.fig.palco{aspect-ratio:4/3;border-radius:18px}
+.testa.due{grid-template-columns:48px 1fr}
+.passo{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.quadro{display:grid;justify-items:center;gap:8px;width:100%;padding:0;border:0;background:none;transition:opacity .35s}
+.quadro .fig{width:auto;max-width:100%;height:clamp(130px,42dvh,340px)}
+.quadro:not(:only-child) .fig{height:clamp(110px,26dvh,240px)}
+.quadro.poi{opacity:.12}
+.passo #palco{width:100%}.passo #palco .fig,.passo #scena .fig{height:auto;max-height:52dvh}
+.passo #scena{width:100%}
+.figure{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%}
+.figure button{padding:0;border:0;border-radius:18px;background:none;outline-offset:3px;transition:opacity .2s}
+.figure button span{display:block;padding:5px 0;font-weight:600}
+.figure button:disabled{color:inherit;cursor:default}
+.si{outline:5px solid #2f9e5b}.figure .si{outline-offset:0}.no{outline:5px solid var(--rosso)}.figure .no{outline-offset:0}.figure .via{opacity:.3}
+.svela{min-height:36px;display:grid;place-items:center}.svela button{min-width:56px;min-height:44px;border:2px solid var(--line);border-radius:12px;background:none;color:var(--soft);font-size:18px;font-weight:600}
+.pezzi,.riga-frase{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;width:100%}
+.pezzi button,.riga-frase button{min-height:52px;padding:6px 18px;border:2px solid var(--line);border-radius:12px;background:var(--bg);font-size:21px;font-weight:600}
+.pezzi button:disabled{opacity:.18;color:inherit}
+.riga-frase{min-height:68px;padding:8px;border-radius:14px;background:var(--panel)}
+.punti{display:flex;gap:8px}.punti i{width:12px;height:12px;border-radius:50%;background:var(--line)}.punti .ora{background:var(--rosso)}
+.sino .btn{min-height:72px;font-size:22px;font-weight:700}
+.figure.tre{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.tre span{font-size:15px;line-height:1.25}
+.voto{margin:0;font-size:52px;font-variant-numeric:tabular-nums}
+.lezione{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;width:100%;margin-top:14px;padding:0 0 16px;border:0;border-radius:18px;background:var(--panel);text-align:start;overflow:hidden}
+.lezione .fig{grid-column:1/-1;aspect-ratio:2/1;border-radius:0}
+.lezione span:not(.btn){padding-left:18px}.lezione small{display:block;color:var(--soft);font-size:16px}.lezione b{font-size:26px;line-height:1.1}
+.lezione .btn{margin-right:16px}.lezione em{grid-column:1/-1;padding-left:18px;font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}
+.zeta{animation:zeta 2.6s ease-in-out infinite alternate}.morde{animation:morde .7s ease-in-out infinite alternate}.beve{animation:morde 1.1s ease-in-out infinite alternate}
+.scuote{animation:scuote .45s ease-in-out infinite alternate}
+@keyframes zeta{from{transform:translateY(5px)}to{transform:translateY(-5px)}}
+@keyframes morde{from{transform:none}to{transform:translate(-2px,2px)}}
+@keyframes scuote{from{transform:translateX(-3px)}to{transform:translateX(3px)}}
+@media(prefers-reduced-motion:reduce){.zeta,.morde,.beve,.scuote{animation:none}}
 
 /* test */
 .prova{gap:6px;padding:0}.prova .testo{display:flex;align-items:center;justify-content:center;gap:12px}.prova .parola{font-size:32px}.prova .def{font-size:18px}.prova .ascolta{width:46px;height:46px;padding:11px;flex:none}
@@ -102,5 +135,5 @@ input[type=range]{width:100%;accent-color:var(--blu);height:36px}
 #barra svg{width:25px;height:25px}#barra [aria-current]{color:var(--rosso)}
 #avviso{position:fixed;inset:auto 16px calc(90px + env(safe-area-inset-bottom));margin:auto;max-width:520px;background:var(--ink);color:var(--bg);border-radius:12px;padding:14px 18px;opacity:0;pointer-events:none;transition:opacity .2s;text-align:center}
 #avviso.su{opacity:1}
-@media(max-height:640px){.emoji{font-size:54px}.frase{font-size:22px}.carta{gap:9px}.parola{font-size:32px}}
+@media(max-height:640px){.passo{gap:8px}.quadro{gap:4px}.quadro:not(:only-child) .fig{height:23dvh}.passo .ascolta{width:50px;height:50px;padding:13px}.passo #scena .fig{max-height:38dvh}.emoji{font-size:54px}.frase{font-size:22px}.carta{gap:9px}.parola{font-size:32px}}
 @media(max-width:350px){.voti button{font-size:15px}}

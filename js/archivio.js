@@ -8,6 +8,8 @@ const VUOTO = () => ({
   note: {},               // word id -> 1, words you already know (never shown)
   prima: [],              // word ids to teach before the others
   giorni: {},             // "2026-12-27" -> { n: new words, r: reviews }
+  lezioni: {},            // lesson id -> { giuste, tot, data } of the last time
+  aperta: null,           // lesson left in the middle: { id, coda: step numbers, errori: step numbers }
 });
 export let dati = VUOTO();
 export let salvataggioRotto = false;
@@ -40,6 +42,8 @@ function unisci(x) {
     note: oggetto(x.note) ? x.note : {},
     prima: Array.isArray(x.prima) ? x.prima.filter(i => typeof i === "string") : [],
     giorni: oggetto(x.giorni) ? x.giorni : {},
+    lezioni: oggetto(x.lezioni) ? Object.fromEntries(Object.entries(x.lezioni).filter(([, l]) => oggetto(l)).map(([k, l]) => [k, { giuste: num(l.giuste, 0, 999, 0), tot: num(l.tot, 0, 999, 0), data: String(l.data) }])) : {},
+    aperta: oggetto(x.aperta) && [x.aperta.coda, x.aperta.errori].every(a => Array.isArray(a) && a.every(Number.isInteger)) ? { id: String(x.aperta.id), coda: x.aperta.coda, errori: x.aperta.errori } : null,
   };
 }
 export const esporta = () => JSON.stringify(dati);

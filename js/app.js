@@ -2,8 +2,11 @@ import * as A from "./archivio.js";
 import { dati } from "./archivio.js";
 import * as M from "./mazzo.js";
 import * as V from "./voce.js";
-import { nuovoTest, livelloDi, LIVELLI, PER_LIVELLO } from "./test.js";
+import { nuovoTest, LIVELLI } from "./test.js";
 import { scena } from "./scena.js";
+import { figura } from "./figure.js";
+import { lezioni, caricaLezioni } from "./lezioni.js";
+import { lezione } from "./corso.js";
 
 const app = document.getElementById("app"), barra = document.getElementById("barra"), avviso = document.getElementById("avviso");
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
@@ -37,12 +40,10 @@ function velata(v) {
 
 /* ---------- first visit ---------- */
 function benvenuto() {
-  schermo(`${scena()}<h1>Ciao! Impariamo l'italiano in italiano.</h1>
-    <p>Qui non c'è nessuna traduzione. Guardi, ascolti, parli.</p>
+  schermo(`${scena()}<h1>Ciao!</h1><p class="def" style="margin-bottom:12px">👀 Guarda. 👂 Ascolta. 🗣️ Parla.</p>
     <div class="nota"><button class="btn larga" data-a="prova">🔊 Prova la voce</button><span id="aiuto" role="status"></span></div>
-    <div class="gruppo"><button class="btn forte larga" data-a="test">Scopri il tuo livello</button>
-    <button class="btn larga" data-a="zero">Parto da zero</button></div>`,
-    { test: faiTest, zero() { dati.livello = { da: 1, liv: 1, data: A.giorno() }; A.salva(); vai("oggi"); },
+    <div class="gruppo"><button class="btn forte larga" data-a="via">Comincia ${FRECCIA}</button></div>`,
+    { via() { dati.livello = { da: 1, liv: 1, data: A.giorno() }; A.salva(); apri(lezioni[0].id); },
       prova: () => provaVoce("Ciao! Come stai? Andiamo a prendere un caffè?") }, { piena: true });
 }
 // a muted phone still reports "playing", so after the sound we always say what to check
@@ -73,7 +74,7 @@ function faiTest() {
       <div class="testo"><h1 class="parola">${esc(p.id)}</h1><button class="ascolta" data-a="ascolta" aria-label="Ascolta">${ALTO}</button></div><p class="def">${evidenzia(frase)}</p></div>
       <div class="scelte">${scelte.map(s => `<button data-a="scegli" data-id="${esc(s.id)}"><span aria-hidden="true">${s.e}</span><span>${velata(s)}</span></button>`).join("")}
       <button data-a="scegli" data-id=""><span aria-hidden="true">🤷</span><span>Non lo so</span></button></div>`,
-      { esci: () => (V.zitto(), avvia()), ascolta: () => V.parla(frase), scegli: b => scegli(b.dataset.id) }, { piena: true });
+      { esci: () => (V.zitto(), vai("opzioni")), ascolta: () => V.parla(frase), scegli: b => scegli(b.dataset.id) }, { piena: true });
     scrollTo(0, 0); V.parla(p.id);
   };
   passo();
@@ -85,26 +86,23 @@ function risultato(r) {
   const testo = r.da === 1 ? "Cominciamo dalle parole più usate." : `Conosci già molte delle prime ${r.da - 1} parole. Cominciamo da lì.`;
   schermo(`<div class="carta" style="padding-top:12vh"><div class="emoji">🎯</div><h1>Il tuo livello è ${r.liv} di ${LIVELLI}</h1><p class="def">${testo}</p>
     ${r.sbagliate.length ? `<p>Le parole difficili del test arrivano per prime:</p><p><b>${r.sbagliate.map(esc).join(", ")}</b></p>` : ""}</div>
-    <div class="giu"><button class="btn forte larga" data-a="ok">Avanti</button></div>`, { ok: () => vai("oggi") }, { piena: true });
+    <div class="giu"><button class="btn forte larga" data-a="ok">Avanti</button></div>`, { ok: () => vai("parole") }, { piena: true });
 }
 
-/* ---------- today ---------- */
+/* ---------- today: the lessons ---------- */
+const apri = id => lezione(lezioni.find(l => l.id === id), { schermo, esc, evidenzia, ALTO, CHIUDI, esci: () => vai("oggi") });
 function oggi() {
-  const rip = M.daRipassare().length, nuove = M.prossimeNuove(M.nuoveRimaste()).length, niente = !rip && !nuove;
   const saluto = (h => (h < 5 ? "Buonanotte!" : h < 13 ? "Buongiorno!" : h < 18 ? "Buon pomeriggio!" : "Buonasera!"))(new Date().getHours());
-  const liv = Array.from({ length: LIVELLI }, () => 0);
-  for (const id of new Set([...Object.keys(dati.carte), ...Object.keys(dati.note)])) { const v = M.perId.get(id); if (v?.r) liv[livelloDi(v.r) - 1]++; }
-  const imparate = Object.keys(dati.carte).filter(id => M.perId.has(id)), solide = imparate.filter(id => M.solida(dati.carte[id])).length;
-  const qui = dati.livello.liv - 1;
-  schermo(`${scena()}<h1>${saluto}</h1>
-    ${niente ? `<p>Per oggi hai finito. Bravo! ${prossima()}</p><button class="btn larga" data-a="ancora">Altre 5 parole nuove</button>`
-      : `<div class="conti"><div><b>${rip}</b>da ripassare</div><div><b>${nuove}</b>${nuove === 1 ? "nuova" : "nuove"}</div></div>
-         <button class="btn forte larga" data-a="via">Comincia ${FRECCIA}</button>`}
-    <h2>Le tue parole</h2>
-    <div class="livelli" role="img" aria-label="Livello ${qui + 1} di ${LIVELLI}">${liv.map((n, i) => `<i class="${i === qui ? "qui" : ""}" style="--p:${i < qui ? 100 : Math.min(100, n / PER_LIVELLO * 100)}%"></i>`).join("")}</div>
-    <p class="piano">Livello ${qui + 1} di ${LIVELLI}. ${imparate.length ? `Hai ${plur(imparate.length, "parola", "parole")} nel mazzo${solide ? `, ${solide} ben ${solide === 1 ? "salda" : "salde"} in testa` : ""}.` : "Il mazzo è ancora vuoto."}</p>
-    <h2>I panni stesi</h2><p class="piano">Ogni giorno di studio c'è un vestito in più sul filo. Riempilo fino a domenica!</p>`,
-    { via: () => sessione(M.nuoveRimaste()), ancora: () => sessione(5) });
+  schermo(`${scena()}<h1>${saluto}</h1>${lezioni.map(l => { const f = dati.lezioni[l.id], a = dati.aperta?.id === l.id;
+      return `<button class="lezione" data-a="apri" data-id="${esc(l.id)}">${figura(l.fig, "xMidYMax")}<span><small>Lezione ${esc(l.id)}</small><b>${esc(l.titolo)}</b></span>
+        <span class="btn forte">${a ? "Continua" : f ? "🔁 Ancora" : "Comincia"}</span>${f ? `<em>✓ ${f.giuste} / ${f.tot}</em>` : ""}</button>`; }).join("")}`,
+    { apri: b => apri(b.dataset.id) });
+}
+// the big word deck lives under "Parole": it is for later, when its sentences are readable
+function mazzo() {
+  const rip = M.daRipassare().length, nuove = M.prossimeNuove(M.nuoveRimaste()).length, niente = !rip && !nuove;
+  return niente ? `<p>Per oggi hai finito. Bravo! ${prossima()}</p><button class="btn larga" data-a="ancora">Altre 5 parole nuove</button>`
+    : `<div class="conti"><div><b>${rip}</b>da ripassare</div><div><b>${nuove}</b>${nuove === 1 ? "nuova" : "nuove"}</div></div><button class="btn larga" data-a="via">Comincia ${FRECCIA}</button>`;
 }
 function prossima() {
   const d = Object.values(dati.carte).map(c => new Date(c.due)).sort((a, b) => a - b)[0];
@@ -116,11 +114,11 @@ function sessione(quanteNuove) {
   // reviews first, while you're fresh; then new words. A new word comes back after three other cards.
   const coda = [...M.daRipassare().map(id => ({ id })), ...M.prossimeNuove(quanteNuove).map(id => ({ id, nuova: true }))];
   const viste = new Set(), imparate = new Set(); let fatte = 0;
-  if (!coda.length) return vai("oggi");
+  if (!coda.length) return vai("parole");
 
   const testa = () => { const totale = fatte + coda.length + 1; return `<div class="testa"><button data-a="esci" aria-label="Chiudi">${CHIUDI}</button>
     <div class="avanza" role="progressbar" aria-label="Avanzamento" aria-valuemin="0" aria-valuemax="${totale}" aria-valuenow="${fatte}"><i style="--p:${fatte / totale * 100}%"></i></div><span>${fatte + 1}/${totale}</span></div>`; };
-  const esci = () => { V.zitto(); viste.size || imparate.size ? fine() : vai("oggi"); };
+  const esci = () => { V.zitto(); viste.size || imparate.size ? fine() : vai("parole"); };
 
   function avanti() {
     if (!coda.length) coda.push(...M.traPoco().map(id => ({ id, breve: true })));   // still learning: once more before we stop
@@ -174,7 +172,7 @@ function sessione(quanteNuove) {
       <p class="def">${plur(viste.size, "carta ripassata", "carte ripassate")}, ${plur(el.length, "parola nuova", "parole nuove")}.</p></div>
       ${el.length ? `<h2>Usale oggi con qualcuno</h2><ul class="elenco">${el.map(v => `<li><div class="riga" data-a="senti" data-id="${esc(v.id)}"><span class="e">${v.e}</span><b>${esc(M.mostra(v))}</b><small>🔊</small></div></li>`).join("")}</ul>` : ""}
       <div class="giu"><button class="btn forte larga" data-a="ok">Avanti</button></div>`,
-      { ok: () => vai("oggi"), senti: b => V.parla(M.perId.get(b.dataset.id).s[0][1]) }, { piena: true });
+      { ok: () => vai("parole"), senti: b => V.parla(M.perId.get(b.dataset.id).s[0][1]) }, { piena: true });
   }
   avanti();
 }
@@ -191,7 +189,7 @@ function parole() {
       : filtro === "mazzo" ? tutte.filter(v => dati.carte[v.id]) : filtro === "note" ? tutte.filter(v => dati.note[v.id])
       : filtro === "dopo" ? M.prossimeNuove(60).map(i => M.perId.get(i)) : tutte;
     const max = 150;
-    return (r.length ? "" : `<p class="nota">${q ? "Non trovo questa parola." : filtro === "mazzo" ? "Il mazzo è vuoto. Comincia da “Oggi”!" : "Qui non c'è ancora niente."}</p>`) +
+    return (r.length ? "" : `<p class="nota">${q ? "Non trovo questa parola." : filtro === "mazzo" ? "Il mazzo è vuoto. Tocca “Comincia”!" : "Qui non c'è ancora niente."}</p>`) +
       `<ul class="elenco">${r.slice(0, max).map(v => { const c = dati.carte[v.id];
         const stato = dati.note[v.id] ? "la so" : c ? (M.solida(c) ? "salda" : c.state === M.State.Review ? "in ripasso" : "nuova") : "";
         return `<li><details><summary><span class="e">${v.e}</span><b>${esc(M.mostra(v))}</b><small>${stato}</small></summary><div class="dentro"><p>${esc(v.d)}</p>
@@ -200,9 +198,10 @@ function parole() {
       (r.length > max ? `<p class="piano">Ne vedi ${max} di ${r.length}. Cerca una parola per trovarla.</p>` : "");
   };
   const ridisegna = () => (document.getElementById("lista").innerHTML = lista());
-  schermo(`<h1>Parole</h1><input type="search" id="cerca" placeholder="Cerca una parola" aria-label="Cerca una parola" autocapitalize="off" value="${esc(cerca)}">
+  schermo(`<h1>Parole</h1>${mazzo()}<div style="height:22px"></div><input type="search" id="cerca" placeholder="Cerca una parola" aria-label="Cerca una parola" autocapitalize="off" value="${esc(cerca)}">
     <div class="filtri">${Object.entries(FILTRI).map(([k, n]) => `<button data-a="filtra" data-f="${k}" aria-pressed="${k === filtro}">${n}</button>`).join("")}</div><div id="lista">${lista()}</div>`,
-    { filtra(b) { filtro = b.dataset.f; cerca = ""; parole(); },
+    { via: () => sessione(M.nuoveRimaste()), ancora: () => sessione(5),
+      filtra(b) { filtro = b.dataset.f; cerca = ""; parole(); },
       senti: b => V.parla(M.perId.get(b.dataset.id).s.map(s => s[1])),
       metti(b) { M.aggiungi(b.dataset.id); di("Fatto: è nel mazzo."); controlla(); ridisegna(); },
       so(b) { M.giaNota(b.dataset.id); di("Bene! Non te la chiedo più."); controlla(); ridisegna(); } });
@@ -252,6 +251,6 @@ const avvia = () => vai("oggi");
 addEventListener("hashchange", mostraPagina);
 
 A.carica();
-M.caricaParole().then(mostraPagina).catch(() => schermo(`<div class="carta" style="padding-top:25vh"><div class="emoji">📡</div><h1>Non riesco a caricare le parole</h1><p class="def">Controlla Internet e prova di nuovo.</p></div><button class="btn forte larga" data-a="r">Riprova</button>`, { r: () => location.reload() }, { piena: true }));
+Promise.all([M.caricaParole(), caricaLezioni()]).then(mostraPagina).catch(() => schermo(`<div class="carta" style="padding-top:25vh"><div class="emoji">📡</div><h1>Non riesco a caricare le parole</h1><p class="def">Controlla Internet e prova di nuovo.</p></div><button class="btn forte larga" data-a="r">Riprova</button>`, { r: () => location.reload() }, { piena: true }));
 // offline copy; only on https or localhost
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
